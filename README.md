@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-11-28 16:02** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-11-29 16:04** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Senior Software Engineer – Python / AI Insurance SaaS | remote hunter | United States | 2026-11-28 15:56 UTC | visa | [Apply](https://jaabz.com/jobs/315485-senior-software-engineer-python-ai-insurance-saas) |
-| Senior/Staff/Principal RTL IC Design Engineer (AI Infrastructure) | CyberCoders | United State | 2026-11-28 15:55 UTC | visa | [Apply](https://jaabz.com/jobs/286064-ic-design-engineer-senior-staff-or-principal-up-to-580k-tc) |
-| Junior Data Engineer | BeaconFire Inc. | United States | 2026-11-28 15:53 UTC | visa | [Apply](https://jaabz.com/jobs/315480-data-engineer) |
-| Senior Principal Systems Engineer / Researcher – Chromium-Based Prisma Browser | Palo Alto Networks | United States | 2026-11-28 15:52 UTC | visa | [Apply](https://jaabz.com/jobs/315482-senior-principal-software-engineer-c-low-level-prisma-browser) |
-| Product Engineer (Mid/Senior/Lead) – AI-Native Platform / London Hybrid | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 15:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315481-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
-| Junior Generative AI Engineer | BeaconFire Inc. | United States | 2026-11-28 14:21 UTC | visa | [Apply](https://jaabz.com/jobs/315458-generative-ai-engineer) |
-| Java Full Stack Developer with AI Integration | BeaconFire Inc. | United States | 2026-11-28 14:09 UTC | visa | [Apply](https://jaabz.com/jobs/315448-l1-java-software-developer) |
-| Senior / Staff Product Engineer – Production Agentic AI (London Relocation) | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 13:58 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315447-senior-staff-product-engineers-tech-agnostic-production-agentic-ai-european-relocation-to-london-aps100k-aps200k-equity-aps15k-relocation-package-family-visa-sponsorship) |
-| Business Manager, Product Analytics | Capital One | United States | 2026-11-28 13:43 UTC | visa | [Apply](https://jaabz.com/jobs/315441-business-manager-product-analytics) |
-| Senior Product Engineer (Python/Go) | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 13:20 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/311220-senior-product-engineer-python-go-ts-production-agentic-ai-b2c-start-up-series-a-aps100k-aps250k-equity-london-5-days-visa-sponsorship-relocation) |
-| FPGA Engineer Intern | Optiver | United States | 2026-11-28 12:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315415-fpga-engineer-intern-summer-2027-chicago) |
-| Java Software Engineer | BeaconFire Inc. | United States | 2026-11-28 12:46 UTC | visa | [Apply](https://jaabz.com/jobs/315413-java-software-engineer) |
-| Product Engineer (Mid/Senior/Lead) – AI-Native Platform / London Hybrid | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-28 12:36 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315408-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
-| General Ledger Manager | fal | United States | 2026-11-28 11:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315381-general-ledger-manager-accounting) |
-| Informatica PowerCenter Developer with Teradata | cloudscouts software solutions llc | United States | 2026-11-28 11:44 UTC | visa | [Apply](https://jaabz.com/jobs/315387-informatica-powercenter-with-teradata) |
+| Azure Cloud Technical Architect (Malta) | Black Pen Recruitment | MALTA | 2026-11-29 15:59 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315921-azure-cloud-architect-relocate-to-malta-with-visa) |
+| Junior Data Engineer | BeaconFire Inc. | United States | 2026-11-29 15:58 UTC | visa | [Apply](https://jaabz.com/jobs/315967-data-engineer) |
+| Partner Account Manager - France | anthropic | FRANCE | 2026-11-29 15:54 UTC | visa | [Apply](https://jaabz.com/jobs/315965-partner-account-manager-france) |
+| Mechanical Production Engineer - Modification Group | amac aerospace switzerland ag | SWITZERLAND | 2026-11-29 15:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315960-mechanical-production-engineer-modification-group) |
+| AI Engineer / LLM Engineer / Data Scientist – Hybrid – Tokyo, Japan | Superstars | JAPAN | 2026-11-29 15:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315944-weare-hiring-ai-engineers-llm-engineers-data-scientists-d-ayen6maayen12m-yearly-d-tokyo-japan-hybrid-d-visa-sponsorship-relocation-support-available) |
+| Junior Generative AI Engineer | BeaconFire Inc. | United States | 2026-11-29 15:18 UTC | visa | [Apply](https://jaabz.com/jobs/315945-generative-ai-engineer) |
+| Data Engineer, Data Analyst & IT Consultant – Tokyo, Japan | Superstars | JAPAN | 2026-11-29 15:14 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315939-d-weare-hiring-data-engineers-data-analysts-it-consultants-d-ayen5maayen15m-d-tokyo-japan-hybridremote-d-visa-sponsorship-relocation-support-available) |
+| Senior Software Engineer | GreenFlux | — | 2026-11-29 15:04 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315926-senior-software-engineer) |
+| IT Quality Assurance & Software Testing Engineer – Microsoft Dynamics 365 | pending (visasponsor.jobs) | UNITED KINGDOM | 2026-11-29 14:16 UTC | visa | [Apply](https://jaabz.com/jobs/315918-it-quality-assurance-software-testing-engineer-microsoft-dynamics-365-d365) |
+| Junior Software Developer – The Groves Mobile App (AI-Assisted) | sihamco | SAUDI ARABIA | 2026-11-29 13:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315905-junior-software-developer) |
+| Junior Software Developer (Mobile & Platform) | sihamco | SAUDI ARABIA | 2026-11-29 12:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315880-junior-software-developer) |
+| AI Recruiting Agent Engineer | metaview | United States | 2026-11-29 12:44 UTC | visa | [Apply](https://jaabz.com/jobs/315882-member-of-product-staff-engineer-san-francisco) |
+| Verification Engineer – Computer Vision ASIC | Qualcomm | IRELAND | 2026-11-29 12:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315881-eva-design-verification-engineer-senior-cork-ireland) |
+| Junior Software Developer | sihamco | SAUDI ARABIA | 2026-11-29 12:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315875-junior-software-developer) |
+| Product Engineer | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-29 12:34 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315871-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
