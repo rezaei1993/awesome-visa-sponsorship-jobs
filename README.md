@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-11-29 16:04** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-11-30 20:01** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Azure Cloud Technical Architect (Malta) | Black Pen Recruitment | MALTA | 2026-11-29 15:59 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315921-azure-cloud-architect-relocate-to-malta-with-visa) |
-| Junior Data Engineer | BeaconFire Inc. | United States | 2026-11-29 15:58 UTC | visa | [Apply](https://jaabz.com/jobs/315967-data-engineer) |
-| Partner Account Manager - France | anthropic | FRANCE | 2026-11-29 15:54 UTC | visa | [Apply](https://jaabz.com/jobs/315965-partner-account-manager-france) |
-| Mechanical Production Engineer - Modification Group | amac aerospace switzerland ag | SWITZERLAND | 2026-11-29 15:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315960-mechanical-production-engineer-modification-group) |
-| AI Engineer / LLM Engineer / Data Scientist – Hybrid – Tokyo, Japan | Superstars | JAPAN | 2026-11-29 15:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315944-weare-hiring-ai-engineers-llm-engineers-data-scientists-d-ayen6maayen12m-yearly-d-tokyo-japan-hybrid-d-visa-sponsorship-relocation-support-available) |
-| Junior Generative AI Engineer | BeaconFire Inc. | United States | 2026-11-29 15:18 UTC | visa | [Apply](https://jaabz.com/jobs/315945-generative-ai-engineer) |
-| Data Engineer, Data Analyst & IT Consultant – Tokyo, Japan | Superstars | JAPAN | 2026-11-29 15:14 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315939-d-weare-hiring-data-engineers-data-analysts-it-consultants-d-ayen5maayen15m-d-tokyo-japan-hybridremote-d-visa-sponsorship-relocation-support-available) |
-| Senior Software Engineer | GreenFlux | — | 2026-11-29 15:04 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315926-senior-software-engineer) |
-| IT Quality Assurance & Software Testing Engineer – Microsoft Dynamics 365 | pending (visasponsor.jobs) | UNITED KINGDOM | 2026-11-29 14:16 UTC | visa | [Apply](https://jaabz.com/jobs/315918-it-quality-assurance-software-testing-engineer-microsoft-dynamics-365-d365) |
-| Junior Software Developer – The Groves Mobile App (AI-Assisted) | sihamco | SAUDI ARABIA | 2026-11-29 13:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315905-junior-software-developer) |
-| Junior Software Developer (Mobile & Platform) | sihamco | SAUDI ARABIA | 2026-11-29 12:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315880-junior-software-developer) |
-| AI Recruiting Agent Engineer | metaview | United States | 2026-11-29 12:44 UTC | visa | [Apply](https://jaabz.com/jobs/315882-member-of-product-staff-engineer-san-francisco) |
-| Verification Engineer – Computer Vision ASIC | Qualcomm | IRELAND | 2026-11-29 12:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315881-eva-design-verification-engineer-senior-cork-ireland) |
-| Junior Software Developer | sihamco | SAUDI ARABIA | 2026-11-29 12:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315875-junior-software-developer) |
-| Product Engineer | owen thomas / b corp™ | UNITED KINGDOM | 2026-11-29 12:34 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/315871-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
+| Full-Stack / Backend Engineer – AI Agents & Infrastructure | clera | United States | 2026-11-30 19:57 UTC | visa | [Apply](https://jaabz.com/jobs/316741-software-engineer) |
+| Junior Talent Acquisition Manager (m/f/d) â Blue Collar & High Volume Recruiting | limehome | GERMANY | 2026-11-30 19:31 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316740-junior-talent-acquisition-manager-mfd-a-blue-collar-high-volume-recruiting) |
+| Member of Technical Staff - Safety | reflection | United States | 2026-11-30 19:24 UTC | visa | [Apply](https://jaabz.com/jobs/316727-member-of-technical-staff-safety) |
+| Founding Full-Stack Engineer | dex | United States | 2026-11-30 19:20 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
+| Senior Machine Learning Engineering Manager (ADAS) | wayve | ISRAEL | 2026-11-30 19:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/291400-machine-learning-engineering-manager-adas) |
+| Site Reliability Engineer | Radley James | SINGAPORE | 2026-11-30 19:11 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316723-site-reliability-engineer-electronic-trading) |
+| Senior/Staff/Principal RTL IC Design Engineer (AI Infrastructure) | CyberCoders | United State | 2026-11-30 19:08 UTC | visa | [Apply](https://jaabz.com/jobs/286064-ic-design-engineer-senior-staff-or-principal-up-to-580k-tc) |
+| Full-Stack Engineer | alexander chapman | United States | 2026-11-30 19:05 UTC | visa | [Apply](https://jaabz.com/jobs/316676-principal-staff-software-engineer) |
+| SAP Analytics Cloud (SAC) Consultant / Developer | A2G Consulting BV (A2G Technologies) | NETHERLANDS | 2026-11-30 18:58 UTC | visa | [Apply](https://jaabz.com/jobs/316666-sap-analytics-cloud-sac-consultant-developer) |
+| Entry-Level Data Analyst | ATC | United States | 2026-11-30 18:58 UTC | visa | [Apply](https://jaabz.com/jobs/176588-data-analyst) |
+| Entry-Level Business Analyst | ATC | United States | 2026-11-30 18:56 UTC | visa | [Apply](https://jaabz.com/jobs/159383-business-analyst) |
+| Production Engineer – Mechanical/Robotic | aoi | United States | 2026-11-30 18:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316662-production-engineer-mechanicalrobotic) |
+| ServiceNow GenAI Engineer | Wypoon Technologies | NETHERLANDS | 2026-11-30 18:50 UTC | visa | [Apply](https://jaabz.com/jobs/316664-servicenow-genai-engineer-a-relocation-provided) |
+| Senior Forensics Engineer | wayve | United States | 2026-11-30 18:49 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316659-senior-forensics-engineer) |
+| ServiceNow GenAI Engineer  â (Relocation Provided) | Wypoon Technologies | NETHERLANDS | 2026-11-30 18:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/274300-servicenow-genai-engineer-a-relocation-provided) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
