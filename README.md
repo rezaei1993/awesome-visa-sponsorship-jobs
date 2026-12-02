@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-11-30 20:01** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-02 04:08** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Full-Stack / Backend Engineer – AI Agents & Infrastructure | clera | United States | 2026-11-30 19:57 UTC | visa | [Apply](https://jaabz.com/jobs/316741-software-engineer) |
-| Junior Talent Acquisition Manager (m/f/d) â Blue Collar & High Volume Recruiting | limehome | GERMANY | 2026-11-30 19:31 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316740-junior-talent-acquisition-manager-mfd-a-blue-collar-high-volume-recruiting) |
-| Member of Technical Staff - Safety | reflection | United States | 2026-11-30 19:24 UTC | visa | [Apply](https://jaabz.com/jobs/316727-member-of-technical-staff-safety) |
-| Founding Full-Stack Engineer | dex | United States | 2026-11-30 19:20 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
-| Senior Machine Learning Engineering Manager (ADAS) | wayve | ISRAEL | 2026-11-30 19:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/291400-machine-learning-engineering-manager-adas) |
-| Site Reliability Engineer | Radley James | SINGAPORE | 2026-11-30 19:11 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316723-site-reliability-engineer-electronic-trading) |
-| Senior/Staff/Principal RTL IC Design Engineer (AI Infrastructure) | CyberCoders | United State | 2026-11-30 19:08 UTC | visa | [Apply](https://jaabz.com/jobs/286064-ic-design-engineer-senior-staff-or-principal-up-to-580k-tc) |
-| Full-Stack Engineer | alexander chapman | United States | 2026-11-30 19:05 UTC | visa | [Apply](https://jaabz.com/jobs/316676-principal-staff-software-engineer) |
-| SAP Analytics Cloud (SAC) Consultant / Developer | A2G Consulting BV (A2G Technologies) | NETHERLANDS | 2026-11-30 18:58 UTC | visa | [Apply](https://jaabz.com/jobs/316666-sap-analytics-cloud-sac-consultant-developer) |
-| Entry-Level Data Analyst | ATC | United States | 2026-11-30 18:58 UTC | visa | [Apply](https://jaabz.com/jobs/176588-data-analyst) |
-| Entry-Level Business Analyst | ATC | United States | 2026-11-30 18:56 UTC | visa | [Apply](https://jaabz.com/jobs/159383-business-analyst) |
-| Production Engineer – Mechanical/Robotic | aoi | United States | 2026-11-30 18:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316662-production-engineer-mechanicalrobotic) |
-| ServiceNow GenAI Engineer | Wypoon Technologies | NETHERLANDS | 2026-11-30 18:50 UTC | visa | [Apply](https://jaabz.com/jobs/316664-servicenow-genai-engineer-a-relocation-provided) |
-| Senior Forensics Engineer | wayve | United States | 2026-11-30 18:49 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/316659-senior-forensics-engineer) |
-| ServiceNow GenAI Engineer  â (Relocation Provided) | Wypoon Technologies | NETHERLANDS | 2026-11-30 18:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/274300-servicenow-genai-engineer-a-relocation-provided) |
+| AI Agent Engineer | Puffy | EMEA | 2026-12-02 03:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/318004-ai-agent-engineer-internal-workflows-based-on-site-in-dubai) |
+| Sales Engineer - DACH Region | brevo | GERMANY | 2026-12-02 03:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317997-sales-engineer-enterprise-dach) |
+| Community Engagement Manager - Australia | anthropic | AUSTRALIA | 2026-12-02 03:39 UTC | visa | [Apply](https://jaabz.com/jobs/265284-community-engagement-manager-data-centres-australia) |
+| Principal Software Engineer, AI Infrastructure - Performance | Microsoft | United States | 2026-12-02 03:23 UTC | visa | [Apply](https://jaabz.com/jobs/317986-principal-software-engineer-ai-infrastructure-performance) |
+| Senior Red Team Operator | Deloitte | United States | 2026-12-02 02:28 UTC | remote, visa | [Apply](https://jaabz.com/jobs/317982-senior-red-team-operator) |
+| Senior Research Scientist – Robotics & Physical AI | the jam l people in robotics | United States | 2026-12-02 02:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317983-senior-research-scientist-l-robotics-physical-ai) |
+| Senior Data Engineer Lead / Architect | machine learning technologies llc | United States | 2026-12-02 02:19 UTC | visa | [Apply](https://jaabz.com/jobs/317955-senior-data-engineer-lead-architect) |
+| FPGA-SoC Design Engineer | theon group | SOUTH AFRICA | 2026-12-02 02:12 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317964-fpga-soc-engineer-a-isr-systems) |
+| AI Agent Engineer | Puffy | UNITED ARAB EMIRATES | 2026-12-02 02:09 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317965-ai-agent-engineer-internal-workflows) |
+| NPI Engineer | wayve | JAPAN | 2026-12-02 02:05 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317966-npi-engineer) |
+| Systems Administrator | Beca | NEW ZEALAND | 2026-12-02 02:03 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317967-systems-administrator-a-defence-and-national-security) |
+| Backend Java Engineer (Entry Level) | BeaconFire Inc. | United State | 2026-12-02 02:00 UTC | visa | [Apply](https://jaabz.com/jobs/292869-backend-java-engineer) |
+| Principal AI/ML Engineer - Cybersecurity | clera | United States | 2026-12-02 01:50 UTC | visa | [Apply](https://jaabz.com/jobs/317937-principal-ai-architect) |
+| Full-Stack Engineer – Reinforcement Learning Data Platform | clera | SINGAPORE | 2026-12-02 01:29 UTC | visa | [Apply](https://jaabz.com/jobs/316063-full-stack-software-engineer-reinforcement-learning) |
+| Product Manager, GTM Agents | anthropic | — | 2026-12-02 00:59 UTC | visa | [Apply](https://jaabz.com/jobs/317931-product-manager-gtm-agents) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
