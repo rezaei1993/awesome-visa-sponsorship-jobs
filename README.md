@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-02 04:08** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-03 08:48** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| AI Agent Engineer | Puffy | EMEA | 2026-12-02 03:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/318004-ai-agent-engineer-internal-workflows-based-on-site-in-dubai) |
-| Sales Engineer - DACH Region | brevo | GERMANY | 2026-12-02 03:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317997-sales-engineer-enterprise-dach) |
-| Community Engagement Manager - Australia | anthropic | AUSTRALIA | 2026-12-02 03:39 UTC | visa | [Apply](https://jaabz.com/jobs/265284-community-engagement-manager-data-centres-australia) |
-| Principal Software Engineer, AI Infrastructure - Performance | Microsoft | United States | 2026-12-02 03:23 UTC | visa | [Apply](https://jaabz.com/jobs/317986-principal-software-engineer-ai-infrastructure-performance) |
-| Senior Red Team Operator | Deloitte | United States | 2026-12-02 02:28 UTC | remote, visa | [Apply](https://jaabz.com/jobs/317982-senior-red-team-operator) |
-| Senior Research Scientist – Robotics & Physical AI | the jam l people in robotics | United States | 2026-12-02 02:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317983-senior-research-scientist-l-robotics-physical-ai) |
-| Senior Data Engineer Lead / Architect | machine learning technologies llc | United States | 2026-12-02 02:19 UTC | visa | [Apply](https://jaabz.com/jobs/317955-senior-data-engineer-lead-architect) |
-| FPGA-SoC Design Engineer | theon group | SOUTH AFRICA | 2026-12-02 02:12 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317964-fpga-soc-engineer-a-isr-systems) |
-| AI Agent Engineer | Puffy | UNITED ARAB EMIRATES | 2026-12-02 02:09 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317965-ai-agent-engineer-internal-workflows) |
-| NPI Engineer | wayve | JAPAN | 2026-12-02 02:05 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317966-npi-engineer) |
-| Systems Administrator | Beca | NEW ZEALAND | 2026-12-02 02:03 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/317967-systems-administrator-a-defence-and-national-security) |
-| Backend Java Engineer (Entry Level) | BeaconFire Inc. | United State | 2026-12-02 02:00 UTC | visa | [Apply](https://jaabz.com/jobs/292869-backend-java-engineer) |
-| Principal AI/ML Engineer - Cybersecurity | clera | United States | 2026-12-02 01:50 UTC | visa | [Apply](https://jaabz.com/jobs/317937-principal-ai-architect) |
-| Full-Stack Engineer – Reinforcement Learning Data Platform | clera | SINGAPORE | 2026-12-02 01:29 UTC | visa | [Apply](https://jaabz.com/jobs/316063-full-stack-software-engineer-reinforcement-learning) |
-| Product Manager, GTM Agents | anthropic | — | 2026-12-02 00:59 UTC | visa | [Apply](https://jaabz.com/jobs/317931-product-manager-gtm-agents) |
+| Software Developer | odoo | BELGIUM | 2026-12-03 08:07 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319068-software-developer) |
+| Founding Engineer, Speech Model Training | Jobgether | NETHERLANDS | 2026-12-03 07:49 UTC | visa | [Apply](https://jaabz.com/jobs/319055-founding-engineer-speech-model-training) |
+| Founding Engineer, Inference | Jobgether | NETHERLANDS | 2026-12-03 07:48 UTC | visa | [Apply](https://jaabz.com/jobs/319060-founding-engineer-inference) |
+| Founding Engineer, Inference | Jobgether | SWITZERLAND | 2026-12-03 07:47 UTC | visa | [Apply](https://jaabz.com/jobs/319061-founding-engineer-inference) |
+| Founding Engineer, Inference | Jobgether | IRELAND | 2026-12-03 07:43 UTC | visa | [Apply](https://jaabz.com/jobs/319062-founding-engineer-inference) |
+| Founding Engineer, Inference | Jobgether | FRANCE | 2026-12-03 07:40 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319063-founding-engineer-inference) |
+| Founding Engineer, Speech Model Training | Jobgether | BRAZIL | 2026-12-03 07:38 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319058-founding-engineer-speech-model-training) |
+| Founding Engineer - Speech Model Training | Jobgether | PORTUGAL | 2026-12-03 07:37 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319059-founding-engineer-speech-model-training) |
+| Founding Engineer, Speech Model Training | Jobgether | CANADA | 2026-12-03 07:36 UTC | visa | [Apply](https://jaabz.com/jobs/319056-founding-engineer-speech-model-training) |
+| Growth Data Scientist | Trust In SODA | United States | 2026-12-03 07:27 UTC | remote, visa | [Apply](https://jaabz.com/jobs/319049-growth-data-scientist) |
+| Systems Administrator – Defence and National Security | Beca | NEW ZEALAND | 2026-12-03 06:42 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319009-systems-administrator-defence-and-national-security) |
+| Senior Member of Technical Staff | Jobgether | United States | 2026-12-03 05:47 UTC | visa | [Apply](https://jaabz.com/jobs/318878-senior-member-of-technical-staff) |
+| Senior Postdoctoral Fellow – Cell Imaging, Genomics & AI | EMBL | GERMANY | 2026-12-03 05:46 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/318879-postdoc-in-ai-driven-microscopy-and-single-cell-genomics-in-the-korbel-lab) |
+| Platform Security Vulnerability Assessment Engineer | anthropic | United States | 2026-12-03 05:44 UTC | visa | [Apply](https://jaabz.com/jobs/318876-offensive-hardware-security-engineer-platform-security) |
+| Data Platform Engineer | DatologyAI | United States | 2026-12-03 05:00 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/318854-software-engineer-data-infrastructure) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
