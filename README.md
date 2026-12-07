@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-06 16:12** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-07 20:36** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Senior/Staff/Principal Physical IC Design Engineer (ASIC) | CyberCoders | United State | 2026-12-06 15:56 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/287921-physical-design-engineer-senior-staff-or-principal-up-to-580k) |
-| Power Systems Engineer | CyberCoders | United States | 2026-12-06 15:56 UTC | visa | [Apply](https://jaabz.com/jobs/319290-sr-power-systems-battery-characterization-engineer) |
-| Junior Data Engineer | BeaconFire Inc. | United States | 2026-12-06 15:55 UTC | visa | [Apply](https://jaabz.com/jobs/321219-data-engineer) |
-| Junior Generative AI Engineer | BeaconFire Inc. | United States | 2026-12-06 15:54 UTC | visa | [Apply](https://jaabz.com/jobs/321223-generative-ai-engineer) |
-| Java Full Stack Developer with AI Integration | BeaconFire Inc. | United States | 2026-12-06 15:51 UTC | visa | [Apply](https://jaabz.com/jobs/321225-junior-java-software-developer) |
-| Software Engineer (Backend & Infrastructure) | asist | UNITED ARAB EMIRATES | 2026-12-06 15:50 UTC | visa | [Apply](https://jaabz.com/jobs/321227-software-engineer-backend-and-cloud) |
-| Software Engineer, Data Platform | numeric | United States | 2026-12-06 15:49 UTC | visa | [Apply](https://jaabz.com/jobs/321220-software-engineer-data-platform) |
-| Senior Python Web Developer - RAG & Agentic AI Engineer | BeaconFire Inc. | NEW YORK CITY METROPOLITAN AREA | 2026-12-06 15:49 UTC | visa | [Apply](https://jaabz.com/jobs/259854-agentic-ai-developer) |
-| Java / Software Developer | BeaconFire Inc. | United States | 2026-12-06 15:36 UTC | visa | [Apply](https://jaabz.com/jobs/321212-java-software-engineer) |
-| Senior / Staff Product Engineer | Owen Thomas | UNITED KINGDOM | 2026-12-06 15:33 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321211-senior-staff-product-engineers-tech-agnostic-production-agentic-ai-european-relocation-to-london-aps100k-aps200k-equity-aps15k-relocation-package-family-visa-sponsorship) |
-| Senior Python Web Application Developer | BeaconFire Inc. | United States | 2026-12-06 15:33 UTC | visa | [Apply](https://jaabz.com/jobs/255986-artificial-intelligence-engineer) |
-| x9 Product Engineers / Mid / Senior / Lead / Tech Agnostic - Go, Python, JVM, TS, Rust, Kotlin / Production Agentic AI / London Hybrid (3 Days) / Â£80-140k + Equity / Visa + Relocate | owen thomas / b corp™ | UNITED KINGDOM | 2026-12-06 15:33 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/319088-x9-product-engineers-mid-senior-lead-tech-agnostic-go-python-jvm-ts-rust-kotlin-production-agentic-ai-london-hybrid-3-days-aps80-140k-equity-visa-relocate) |
-| Senior Product Engineer (Python/Go) | owen thomas / b corp™ | UNITED KINGDOM | 2026-12-06 15:33 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/311220-senior-product-engineer-python-go-ts-production-agentic-ai-b2c-start-up-series-a-aps100k-aps250k-equity-london-5-days-visa-sponsorship-relocation) |
-| Graphic Designer | ss web technologies ltd | UNITED KINGDOM | 2026-12-06 14:22 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321201-junior-graphic-designer) |
-| Senior Python Web Application Developer | BeaconFire Inc. | United States | 2026-12-06 13:43 UTC | visa | [Apply](https://jaabz.com/jobs/262268-generative-ai-engineer) |
+| Senior/Staff/Principal Physical IC Design Engineer (ASIC) | CyberCoders | United State | 2026-12-07 20:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/287921-physical-design-engineer-senior-staff-or-principal-up-to-580k) |
+| Senior Flight Control Laws Engineer | cyient | CANADA | 2026-12-07 20:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/322005-senior-flight-controls-engineer-fly-by-wire-sponsorship-available) |
+| Senior/Staff/Principal RTL IC Design Engineer (AI Infrastructure) | CyberCoders | United State | 2026-12-07 20:34 UTC | visa | [Apply](https://jaabz.com/jobs/286064-ic-design-engineer-senior-staff-or-principal-up-to-580k-tc) |
+| HVAC Validation Engineer | systems technology group, inc. (stg) | United States | 2026-12-07 20:34 UTC | visa | [Apply](https://jaabz.com/jobs/321997-hvac-validation-engineer) |
+| Senior QA Automation Engineer | intellibee inc | United States | 2026-12-07 20:26 UTC | visa | [Apply](https://jaabz.com/jobs/321992-senior-qa-automation-engineer) |
+| Affiliate Manager (iGaming) | grow-tech.com | MALTA | 2026-12-07 20:21 UTC | visa | [Apply](https://jaabz.com/jobs/321991-affiliate-manager-senior-affiliate-manager-igaming-malta-hybrid) |
+| Acoustic Product Manager | soprema | CHINA | 2026-12-07 20:01 UTC | visa | [Apply](https://jaabz.com/jobs/321958-acoustic-product-manager) |
+| Business Analyst | intellibee inc | United States | 2026-12-07 19:58 UTC | visa | [Apply](https://jaabz.com/jobs/321972-business-analyst) |
+| Senior Business Analyst - Financial Services | Precision Technologies | United States | 2026-12-07 19:55 UTC | visa | [Apply](https://jaabz.com/jobs/279993-business-analyst) |
+| Senior Embedded Power Engineer | CyberCoders | United States | 2026-12-07 19:37 UTC | visa | [Apply](https://jaabz.com/jobs/282714-sr-embedded-systems-engineer-battery-characterization) |
+| Arabic-speaking 2D Graphic Designer | hr me | UNITED ARAB EMIRATES | 2026-12-07 19:16 UTC | visa | [Apply](https://jaabz.com/jobs/321914-2d-graphic-designer-dubai) |
+| DBA Engineer | Applause IT Recruitment | UNITED KINGDOM | 2026-12-07 19:05 UTC | visa | [Apply](https://jaabz.com/jobs/321912-database-administrator) |
+| IT Operations Manager (Service Desk Manager) | fp markets | CYPRUS | 2026-12-07 19:00 UTC | visa | [Apply](https://jaabz.com/jobs/321907-it-operations-manager) |
+| Junior / Medior Systems Engineer | a2g consulting bv | NETHERLANDS | 2026-12-07 18:54 UTC | visa | [Apply](https://jaabz.com/jobs/321906-junior-medior-systems-engineer-a-product-development) |
+| Member of Technical Staff — Infrastructure | remanence | FRANCE | 2026-12-07 18:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321884-member-of-technical-staff-a-training-infrastructure) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
