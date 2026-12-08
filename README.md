@@ -41,25 +41,11 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-07 20:36** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-08 19:23** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Senior/Staff/Principal Physical IC Design Engineer (ASIC) | CyberCoders | United State | 2026-12-07 20:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/287921-physical-design-engineer-senior-staff-or-principal-up-to-580k) |
-| Senior Flight Control Laws Engineer | cyient | CANADA | 2026-12-07 20:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/322005-senior-flight-controls-engineer-fly-by-wire-sponsorship-available) |
-| Senior/Staff/Principal RTL IC Design Engineer (AI Infrastructure) | CyberCoders | United State | 2026-12-07 20:34 UTC | visa | [Apply](https://jaabz.com/jobs/286064-ic-design-engineer-senior-staff-or-principal-up-to-580k-tc) |
-| HVAC Validation Engineer | systems technology group, inc. (stg) | United States | 2026-12-07 20:34 UTC | visa | [Apply](https://jaabz.com/jobs/321997-hvac-validation-engineer) |
-| Senior QA Automation Engineer | intellibee inc | United States | 2026-12-07 20:26 UTC | visa | [Apply](https://jaabz.com/jobs/321992-senior-qa-automation-engineer) |
-| Affiliate Manager (iGaming) | grow-tech.com | MALTA | 2026-12-07 20:21 UTC | visa | [Apply](https://jaabz.com/jobs/321991-affiliate-manager-senior-affiliate-manager-igaming-malta-hybrid) |
-| Acoustic Product Manager | soprema | CHINA | 2026-12-07 20:01 UTC | visa | [Apply](https://jaabz.com/jobs/321958-acoustic-product-manager) |
-| Business Analyst | intellibee inc | United States | 2026-12-07 19:58 UTC | visa | [Apply](https://jaabz.com/jobs/321972-business-analyst) |
-| Senior Business Analyst - Financial Services | Precision Technologies | United States | 2026-12-07 19:55 UTC | visa | [Apply](https://jaabz.com/jobs/279993-business-analyst) |
-| Senior Embedded Power Engineer | CyberCoders | United States | 2026-12-07 19:37 UTC | visa | [Apply](https://jaabz.com/jobs/282714-sr-embedded-systems-engineer-battery-characterization) |
-| Arabic-speaking 2D Graphic Designer | hr me | UNITED ARAB EMIRATES | 2026-12-07 19:16 UTC | visa | [Apply](https://jaabz.com/jobs/321914-2d-graphic-designer-dubai) |
-| DBA Engineer | Applause IT Recruitment | UNITED KINGDOM | 2026-12-07 19:05 UTC | visa | [Apply](https://jaabz.com/jobs/321912-database-administrator) |
-| IT Operations Manager (Service Desk Manager) | fp markets | CYPRUS | 2026-12-07 19:00 UTC | visa | [Apply](https://jaabz.com/jobs/321907-it-operations-manager) |
-| Junior / Medior Systems Engineer | a2g consulting bv | NETHERLANDS | 2026-12-07 18:54 UTC | visa | [Apply](https://jaabz.com/jobs/321906-junior-medior-systems-engineer-a-product-development) |
-| Member of Technical Staff — Infrastructure | remanence | FRANCE | 2026-12-07 18:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/321884-member-of-technical-staff-a-training-infrastructure) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
