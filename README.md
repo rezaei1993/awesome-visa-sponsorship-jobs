@@ -41,25 +41,11 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-09 22:11** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-10 23:51** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Head of Talent / First Recruiter (Robotics & Climate Tech) | f1 service centre (client: mit-founded robotics startup) | United States | 2026-12-09 22:01 UTC | visa | [Apply](https://jaabz.com/jobs/323913-founding-lead-recruiter-technical-robotics-on-site-san-leandro-ca) |
-| Flight Software Engineer (Spacecraft Systems) - VLEO Satellites | neworbit | UNITED KINGDOM | 2026-12-09 21:13 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/323878-flight-software-engineer) |
-| .NET Full Stack Developer (Hybrid) | hexplora | United States | 2026-12-09 21:02 UTC | visa | [Apply](https://jaabz.com/jobs/323875-full-stack-developer) |
-| Backend Software Engineer – Java & Generative AI | BeaconFire Inc. | United States | 2026-12-09 21:01 UTC | visa | [Apply](https://jaabz.com/jobs/277005-ai-engineer-a-backend) |
-| IT Support Engineer (Windows Server, Networking, Firewall) | headway management services | UNITED ARAB EMIRATES | 2026-12-09 20:20 UTC | visa | [Apply](https://jaabz.com/jobs/323858-it-support-engineer) |
-| Postdoctoral Fellow in Computational Agent-Based Modelling (Bull Lab) | the francis crick institute | UNITED KINGDOM | 2026-12-09 19:46 UTC | visa | [Apply](https://jaabz.com/jobs/323842-postdoctoral-fellow-bull-lab) |
-| Founding Full-Stack Engineer | dex | United States | 2026-12-09 19:44 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
-| BI & Analytics Engineer (Power BI, Azure, DAX) - Plano, TX | Integra | United States | 2026-12-09 19:33 UTC | visa | [Apply](https://jaabz.com/jobs/323804-bi-analytics-engineer) |
-| Senior Data Scientist - Business Cards & Payments Credit Infrastructure | Capital One | United States | 2026-12-09 19:31 UTC | visa | [Apply](https://jaabz.com/jobs/323805-senior-manager-data-science-business-card-and-payment-people-leader) |
-| Senior BI & Analytics Engineer (Power BI, Azure Fabric, Databricks) | Integra | United States | 2026-12-09 19:27 UTC | visa | [Apply](https://jaabz.com/jobs/323817-senior-bi-analytics-engineer) |
-| Senior Business Analyst (Data Science & Analytics Focus) | Capital One | United States | 2026-12-09 19:26 UTC | visa | [Apply](https://jaabz.com/jobs/323818-sr-business-analyst-us-card) |
-| Entry-Level Business Analyst (Technology Consulting) | perfict global | United States | 2026-12-09 19:23 UTC | visa | [Apply](https://jaabz.com/jobs/323807-business-analyst) |
-| Senior AI/ML Engineer (New York City) | garden street staffing | United States | 2026-12-09 19:22 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/323811-staff-ai-engineering-role) |
-| Entry-Level Data Analyst | ATC | United States | 2026-12-09 19:20 UTC | visa | [Apply](https://jaabz.com/jobs/176588-data-analyst) |
-| Entry-Level Business Analyst | ATC | United States | 2026-12-09 19:20 UTC | visa | [Apply](https://jaabz.com/jobs/159383-business-analyst) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
