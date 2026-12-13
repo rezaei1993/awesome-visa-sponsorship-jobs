@@ -1,11 +1,61 @@
 # Daily Visa Sponsorship Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-12 22:58**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-13 22:41**_
 
 Browse more: [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Solutions Engineer (AI Product Compliance Platform) – Founding Role | ai software company (product compliance platform) | United States | 2026-12-13 21:47 UTC | visa | [Apply](https://jaabz.com/jobs/326574-solutions-engineer) |
+| Senior Project Manager - Avionics, GNC & Flight Software (Spacecraft Development) | the-exploration-company | GERMANY | 2026-12-13 21:24 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326565-senior-project-manager-avionics-gnc-flight-software) |
+| Partner Manager, ASEAN (Singapore) – Risk & Compliance SaaS | australian-founded risk & compliance saas scale-up (unnamed) | SINGAPORE | 2026-12-13 20:55 UTC | visa | [Apply](https://jaabz.com/jobs/326556-partnerships-manager) |
+| Human Resources Manager (Global, North America Focus) | openart | United States | 2026-12-13 20:41 UTC | visa | [Apply](https://jaabz.com/jobs/326553-human-resources-manager) |
+| Applied Research Scientist – Regulated AI Systems (Post-Training & Agents) | Prime Intellect | United States | 2026-12-13 20:30 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326546-applied-researcher-sovereign-ai) |
+| Power Systems Engineer | CyberCoders | United States | 2026-12-13 18:46 UTC | visa | [Apply](https://jaabz.com/jobs/319290-sr-power-systems-battery-characterization-engineer) |
+| Quantitative Software Engineer, Vice President (Lead Securities Quantitative Analytics Specialist) - Python Developer | Wells Fargo | United States | 2026-12-13 18:45 UTC | visa | [Apply](https://jaabz.com/jobs/326505-vice-president-lead-securities-python-quantitative-developer) |
+| Applied Research Scientist - Quantitative Finance & Agentic RL (Remote/Flexible) | Prime Intellect | United States | 2026-12-13 18:44 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326506-applied-researcher-quantitative-finance) |
+| Applied Research Scientist – Robotics & Embodied AI (RL, Simulation, Agent Systems) | Prime Intellect | United States | 2026-12-13 18:43 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326507-applied-researcher-robotics) |
+| Senior/Staff/Principal RTL IC Design Engineer (AI Infrastructure) | CyberCoders | United State | 2026-12-13 18:40 UTC | visa | [Apply](https://jaabz.com/jobs/286064-ic-design-engineer-senior-staff-or-principal-up-to-580k-tc) |
+| Full-Stack Product Engineer (Physics Modeling Platform) | rs global services | United States | 2026-12-13 18:37 UTC | visa | [Apply](https://jaabz.com/jobs/326498-product-engineer-on-site-san-francisco-ca) |
+| Java Software Engineer (MERN/MEAN Stack) | BeaconFire Inc. | United States | 2026-12-13 18:28 UTC | visa | [Apply](https://jaabz.com/jobs/326493-java-software-engineer) |
+| Senior Full Stack Engineer (TypeScript/React/Node.js) - Enterprise SaaS | Huxley | SINGAPORE | 2026-12-13 18:13 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326476-full-stack-engineer-tsnodejsreact) |
+| Inference Infrastructure Engineer (AI/ML Production) | profound people | SINGAPORE | 2026-12-13 18:11 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326478-inference-infrastructure-engineer) |
+| Microsoft 365 & Hybrid Infrastructure Specialist (3-Year Contract) | european molecular biology laboratory (embl) | GERMANY | 2026-12-13 17:24 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326470-microsoft-365-hybrid-infrastructure-specialist) |
+| Senior/Staff/Principal Physical IC Design Engineer (ASIC) | CyberCoders | United State | 2026-12-13 16:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/287921-physical-design-engineer-senior-staff-or-principal-up-to-580k) |
+| Senior Embedded Power Engineer | CyberCoders | United States | 2026-12-13 15:37 UTC | visa | [Apply](https://jaabz.com/jobs/282714-sr-embedded-systems-engineer-battery-characterization) |
+| Forward Deployed Engineer (Enterprise Automation) | brew for talent | United States | 2026-12-13 15:33 UTC | visa | [Apply](https://jaabz.com/jobs/326435-forward-deployed-engineer) |
+| Junior Generative AI Engineer (Remote) | BeaconFire Inc. | United States | 2026-12-13 14:39 UTC | visa | [Apply](https://jaabz.com/jobs/326417-generative-ai-engineer) |
+| Infrastructure & Platform Engineer (Biotech Sequencing) | true-talent-solutions-partners | United States | 2026-12-13 14:17 UTC | visa | [Apply](https://jaabz.com/jobs/326403-lead-platform-engineer) |
+| Developer Relations Engineer (LLM Inference Systems) - Singapore | inferact | SINGAPORE | 2026-12-13 13:29 UTC | visa | [Apply](https://jaabz.com/jobs/326389-member-of-technical-staff-developer-relations) |
+| Financial Services Risk Management Manager (Regulatory Transformation/Compliance/Process & Controls/Non-Financial Risk) - Dublin | EY | IRELAND | 2026-12-13 12:46 UTC | visa | [Apply](https://jaabz.com/jobs/326382-fso-risk-consulting-financial-services-risk-mgmt-manager-dublin) |
+| System Integration & Validation Engineer – Autonomous Vehicle Marshalling (AVM) & AMRs | ford motor company | United States | 2026-12-13 11:53 UTC | visa | [Apply](https://jaabz.com/jobs/326362-autonomous-mobility-solutions-engineer) |
+| Cyber Identity - Saviynt Engineering Manager | Deloitte | United States | 2026-12-13 11:26 UTC | visa | [Apply](https://jaabz.com/jobs/274323-cyber-identity-saviynt-engineering-manager) |
+| Security Engineer - DevSecOps & CI/CD Pipeline (Remote, US) | cisco | United States | 2026-12-13 10:11 UTC | remote, visa | [Apply](https://jaabz.com/jobs/326334-security-engineer-remote-2032162) |
+| HR Operations Specialist (PRO & Recruitment) - Dubai, UAE | royal migration solutions | UNITED ARAB EMIRATES | 2026-12-13 09:52 UTC | visa | [Apply](https://jaabz.com/jobs/326333-human-resources-operations-specialist) |
+| Oracle Generative AI Architect Manager | Deloitte | United States | 2026-12-13 09:46 UTC | visa | [Apply](https://jaabz.com/jobs/326332-oracle-gen-ai-manager) |
+| Research Engineer - AI Systems for Investing (m/f/d) | bit capital gmbh | GERMANY | 2026-12-13 07:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326308-research-engineer-ai-systems-for-investing-mfd) |
+| Applied Research Scientist - Robotics & Embodied AI (RL, Simulation, Agent Systems) | Prime Intellect | United States | 2026-12-13 07:23 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326303-applied-researcher-robotics) |
+| Applied Research Scientist - Private ML Systems & Agent Safety (Regulated Domains) | Prime Intellect | United States | 2026-12-13 07:22 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326302-applied-researcher-sovereign-ai) |
+| Applied Research Scientist - Quantitative Finance & Agentic Reinforcement Learning | Prime Intellect | United States | 2026-12-13 07:13 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326294-applied-researcher-quantitative-finance) |
+| Junior UX Designer (Entry Level) – Web & Mobile Applications | want more | SAUDI ARABIA | 2026-12-13 06:34 UTC | visa | [Apply](https://jaabz.com/jobs/326281-ux-designer) |
+| Manufacturing Engineering Manager (Precision Metal-Mechanical Manufacturing) | collins aerospace | United States | 2026-12-13 06:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326279-manufacturing-engineering-manager-onsite) |
+| Content Development Associate (Fixed-Term) - Training & Learning Materials | one acre fund | BURUNDI | 2026-12-13 06:20 UTC | visa | [Apply](https://jaabz.com/jobs/326267-content-development-associate-fixed-term) |
+| Developer Relations Engineer (LLM Inference Systems) | inferact | SINGAPORE | 2026-12-13 06:11 UTC | visa | [Apply](https://jaabz.com/jobs/326266-member-of-technical-staff-developer-relations) |
+| Trading Risk Protection Analyst (Cyprus) | Exness | CYPRUS | 2026-12-13 04:55 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326242-trading-risk-protection-analyst) |
+| Radar Perception Engineer (Full-Time, Remote in the US) | blue river technology | United States | 2026-12-13 04:20 UTC | visa | [Apply](https://jaabz.com/jobs/326240-radar-perception-engineer) |
+| Junior Data Engineer (ETL/ELT, Python, SQL) | BeaconFire Inc. | United States | 2026-12-13 03:40 UTC | visa | [Apply](https://jaabz.com/jobs/326226-data-engineer) |
+| AI/ML Data & Evaluation Program Manager (Singapore/Remote) | clera | SINGAPORE | 2026-12-13 03:11 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/324621-technical-program-manager) |
+| Oracle Generative AI Architect Manager | Deloitte | United States | 2026-12-13 02:24 UTC | visa | [Apply](https://jaabz.com/jobs/326215-oracle-gen-ai-manager) |
+| Machine Learning Engineer (Clinical AI) – UK-Based, US-Focused Product Squads | referment | UNITED KINGDOM | 2026-12-13 01:24 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326196-senior-aiml-engineer-f567fa0) |
+| System Hardware Validation Engineer (Driver/Firmware Development) - Qualcomm Snapdragon SoCs | qualcomm technologies ireland limited | IRELAND | 2026-12-13 00:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326181-system-hardware-validation-engineer-junior-cork-ireland) |
+| Cybersecurity Leader (Regional) - Cork, Ireland | qualcomm technologies ireland limited | IRELAND | 2026-12-13 00:33 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326178-senior-manager-cyber-security-cork-ireland) |
+| Security Engineer (End-to-End) - Payments & AI Security | snaplii | United States | 2026-12-13 00:11 UTC | visa | [Apply](https://jaabz.com/jobs/326165-security-engineer-payments-and-ai-agents) |
+| Safeguards Enforcement Analyst (Geo Location Operations) | anthropic | United States | 2026-12-13 00:09 UTC | visa | [Apply](https://jaabz.com/jobs/326166-safeguards-enforcement-analyst-geo-operations) |
+| Solutions Engineer (AI Compliance Platform) – New York | seav.ai | United States | 2026-12-12 23:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326143-solutions-engineer-python-sql-ai-prototyping-nyc-fidi-up-to-200k-equity) |
+| AI Developer (Next.js + Supabase) - Full-time or Project | propertysuite | UNITED ARAB EMIRATES | 2026-12-12 23:20 UTC | visa | [Apply](https://jaabz.com/jobs/326128-ai-developer) |
+| Member of Technical Staff - Supercomputing Infrastructure (DevOps) | longrun | United States | 2026-12-12 23:08 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326127-member-of-technical-staff-supercomputing) |
+| Member of Technical Staff - Supercomputing Infrastructure (DevOps/Cloud) | longrun | United States | 2026-12-12 23:05 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326126-member-of-technical-staff-supercomputing) |
+| Sr. Staff Site Reliability Engineer (SRE) | archer | United States | 2026-12-12 23:01 UTC | visa | [Apply](https://jaabz.com/jobs/276135-sr-staff-site-reliability-engineer) |
 | Full-Stack AI Engineer (Cyber Security SaaS) - London | totaljobs | UNITED KINGDOM | 2026-12-12 22:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326114-full-stack-ai-engineer) |
 | Staff Machine Learning Engineer (Credit Lending Models) | Affirm | SPAIN | 2026-12-12 22:02 UTC | visa | [Apply](https://jaabz.com/jobs/326112-staff-machine-learning-engineer-credit-international-ml) |
 | Senior Backend Software Engineer (Fintech, Distributed Systems) | talenthop | United States | 2026-12-12 21:57 UTC | remote, visa | [Apply](https://jaabz.com/jobs/274705-senior-software-engineer) |
@@ -25,62 +75,12 @@ Browse more: [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)
 | Event Marketing Manager (Integrated Programs) | fal | United States | 2026-12-12 20:01 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326044-event-marketing-conferences-integrated-programs) |
 | Growth Partnership Manager (Financial Technology & Banking Expansion) | column | UNITED ARAB EMIRATES | 2026-12-12 19:42 UTC | visa | [Apply](https://jaabz.com/jobs/326029-growth-russian-speaking) |
 | Software Engineer - Multi-Agent Orchestration & Customer Integrations (Logistics Systems) | speak to kit | United States | 2026-12-12 19:08 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/326011-forward-deployed-engineer) |
-| Senior Embedded Power Engineer | CyberCoders | United States | 2026-12-12 18:59 UTC | visa | [Apply](https://jaabz.com/jobs/282714-sr-embedded-systems-engineer-battery-characterization) |
 | Product Designer (B2B Restaurant Tech) – Hybrid/Remote | world wide talents - academy | United States | 2026-12-12 18:52 UTC | visa | [Apply](https://jaabz.com/jobs/326000-product-designer) |
 | Product Designer (B2B Restaurant Tech) – Hybrid/Remote | world wide talents - academy | United States | 2026-12-12 18:50 UTC | visa | [Apply](https://jaabz.com/jobs/325999-product-designer) |
 | Product Designer (B2B SaaS) - Restaurant Tech | world wide talents - academy | United States | 2026-12-12 18:48 UTC | visa | [Apply](https://jaabz.com/jobs/325997-product-designer) |
 | Commercial Printing & Prepress Specialist (Offset & CTP) – North Cyprus | print house trade ltd. | CYPRUS | 2026-12-12 18:46 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325995-senior-graphic-designer-prepress-ctp-specialist) |
 | Junior AI Graphic Designer (Full-Time, Riyadh, Saudi Arabia) | sihamco | SAUDI ARABIA | 2026-12-12 18:45 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325996-full-time-graphic-designer-junior-a-with-presentation-design-skills-riyadh-a-saudi-arabia) |
 | CTO Engineering Lead (Full-Stack) – Fintech Automation Platform | early-stage fintech (unnamed partner company) | UNITED KINGDOM | 2026-12-12 18:26 UTC | visa | [Apply](https://jaabz.com/jobs/325962-senior-product-engineer-up-to-aps130k) |
-| Senior/Staff/Principal RTL IC Design Engineer (AI Infrastructure) | CyberCoders | United State | 2026-12-12 18:23 UTC | visa | [Apply](https://jaabz.com/jobs/286064-ic-design-engineer-senior-staff-or-principal-up-to-580k-tc) |
-| Java Software Engineer (MERN/MEAN Stack) | BeaconFire Inc. | United States | 2026-12-12 18:23 UTC | visa | [Apply](https://jaabz.com/jobs/325963-java-software-engineer) |
-| Agentic AI Engineer (Python) | BeaconFire Inc. | United States | 2026-12-12 18:22 UTC | visa | [Apply](https://jaabz.com/jobs/201514-agentic-ai-engineer-python) |
-| Agentic AI Python Developer (Vertex AI RAG Systems) | BeaconFire Inc. | United States | 2026-12-12 18:17 UTC | visa | [Apply](https://jaabz.com/jobs/325976-jr-generative-ai-engineer-python) |
-| Software Engineer (Marketplace) - Full-Stack/Backend | alfa ai | United States | 2026-12-12 18:10 UTC | visa | [Apply](https://jaabz.com/jobs/325961-software-engineer-a-marketplace) |
-| Java Engineers (Lead / Mid-level / Junior) - Hartford, CT / Dallas, TX | exatech inc | United States | 2026-12-12 17:08 UTC | visa | [Apply](https://jaabz.com/jobs/325935-java-engineers-lead-mid-level-junior-hartford-ct-dallas-tx-con-full-time) |
-| Sandbox Security Engineer (Cyber Security) | reflection | United States | 2026-12-12 16:34 UTC | visa | [Apply](https://jaabz.com/jobs/325928-mts-shared-services-security) |
-| Senior Strategy Consultant, Data AI and Technology (Life Sciences) | Fusion Consulting | GERMANY | 2026-12-12 16:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325919-data-strategy-consultant) |
-| Enterprise Deployment Lead (AI/Automation) – SAP & Finance Operations | flowgen labs | United States | 2026-12-12 16:26 UTC | visa | [Apply](https://jaabz.com/jobs/325921-ai-strategist) |
-| Java Full Stack Developer with AI Integration (Spring Boot, RAG, Microservices) | BeaconFire Inc. | United States | 2026-12-12 16:25 UTC | visa | [Apply](https://jaabz.com/jobs/325922-java-software-developer-l1) |
-| Cyber Security Engineers (Full-Time) – UAE with Visa Assistance | wave visas | UNITED ARAB EMIRATES | 2026-12-12 15:21 UTC | visa | [Apply](https://jaabz.com/jobs/325875-cyber-security-engineer) |
-| Senior SDET (Software Development Engineer in Test) - 12+ Years of Experience | Bright Vision Technologies | United States | 2026-12-12 15:16 UTC | visa | [Apply](https://jaabz.com/jobs/325891-12-year-sdet-with-ai-software-development-engineer-in-test) |
-| Agentic AI Python Developer (Vertex AI RAG Systems) | BeaconFire Inc. | United States | 2026-12-12 15:13 UTC | visa | [Apply](https://jaabz.com/jobs/325889-jr-generative-ai-engineer-python) |
-| Java Full Stack Developer with AI Integration (Spring Boot, RAG, Microservices) | BeaconFire Inc. | United States | 2026-12-12 15:11 UTC | visa | [Apply](https://jaabz.com/jobs/325887-java-software-developer-l1) |
-| Junior Generative AI Engineer | BeaconFire Inc. | United States | 2026-12-12 15:10 UTC | visa | [Apply](https://jaabz.com/jobs/325885-generative-ai-engineer) |
-| Lead Front-End Engineer (React) - kintone Modernization (Tokyo/Osaka) | cybozu (kintone developer) | JAPAN | 2026-12-12 15:09 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325881-afrontend-product-engineeraflextime-fully-remote-available-major-groupware-no-code-business-app-platform-react-or-vue-spa-3-years-typescript-japanese-n1-level) |
-| Salesforce Administrator/Developer (Fixed-Term Contract) | london school of economics and political science | UNITED KINGDOM | 2026-12-12 14:08 UTC | visa | [Apply](https://jaabz.com/jobs/325859-salesforce-administratordeveloper) |
-| People Operations Lead (HR Generalist) | DualEntry | United States | 2026-12-12 13:54 UTC | visa | [Apply](https://jaabz.com/jobs/325855-people-operations-generalist-nyc) |
-| AIT EVT & Thermal Engineer (Aerospace) - Full-time | The Exploration Company | GERMANY | 2026-12-12 13:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325845-ait-evt-thermal-engineer) |
-| Field Marketing Manager (B2B Partner Programs) | aaru | United States | 2026-12-12 13:09 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325841-field-marketing-manager) |
-| Senior Robotics Software Engineer – Perception & Localization | digivance solutions | United States | 2026-12-12 12:54 UTC | visa | [Apply](https://jaabz.com/jobs/325837-senior-robotics-software-engineer-a-perception-localization) |
-| Outreach & Communication Specialist (Graphic Design Focus) | gcpd (governor’s council for people with disabilities) | United States | 2026-12-12 12:28 UTC | visa | [Apply](https://jaabz.com/jobs/325825-outreach-communication-specialist) |
-| Senior Full Stack Product Engineer (AI/Data Platform) | digivance solutions | United States | 2026-12-12 12:06 UTC | visa | [Apply](https://jaabz.com/jobs/325819-senior-full-stack-product-engineer) |
-| Senior Full Stack Engineer (TypeScript, React, AWS) – Enterprise B2B SaaS | Huxley | SINGAPORE | 2026-12-12 11:38 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325805-full-stack-engineer-tsnodejsreact) |
-| AI Model Development Engineer (Machine Learning) - Sydney, Australia | dreamerlabs | AUSTRALIA | 2026-12-12 11:36 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325804-staff-ai-engineer-product) |
-| Safeguards Enforcement Analyst (Geo Location Operations) | anthropic | United States | 2026-12-12 10:43 UTC | visa | [Apply](https://jaabz.com/jobs/325781-safeguards-enforcement-analyst-geo-operations) |
-| Information Security Engineering Intern (Cyber Security) | Revolut | POLAND | 2026-12-12 10:42 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325785-internship-programme-2027-information-security-engineer-operations) |
-| Senior Director of AI Software Engineering (Machine Learning & LLM Architecture) | Capital One | United States | 2026-12-12 10:40 UTC | visa | [Apply](https://jaabz.com/jobs/325790-senior-director-software-engineering-ai) |
-| Lead Data Engineer - Databricks (Full-time) | Deloitte | United States | 2026-12-12 10:15 UTC | visa | [Apply](https://jaabz.com/jobs/325767-lead-data-engineer) |
-| Senior SDET (Software Development Engineer in Test) - AI & Test Automation Specialist | Bright Vision Technologies | United States | 2026-12-12 09:55 UTC | visa | [Apply](https://jaabz.com/jobs/325758-d-hiring-12-year-sdet-software-development-engineer-in-test) |
-| Legal and Product Engineer (Patent Attorney) – AI & LegalTech | beacon legal | UNITED KINGDOM | 2026-12-12 09:29 UTC | visa | [Apply](https://jaabz.com/jobs/325750-legal-engineer) |
-| Cyber Security Engineer | everforth cybercoders | United States | 2026-12-12 08:10 UTC | visa | [Apply](https://jaabz.com/jobs/325735-principal-asic-architect-memory-systems-ai-interconnects) |
-| Design Engineer (Frontend/Developer Experience) | exa | United States | 2026-12-12 07:46 UTC | visa | [Apply](https://jaabz.com/jobs/325728-design-engineer) |
-| O&M Curam Database Administrator (Oracle DBA) - Raleigh, NC | intellibee inc | United States | 2026-12-12 07:39 UTC | visa | [Apply](https://jaabz.com/jobs/325727-om-curam-database-admin) |
-| Avionics Systems Engineer (Master's Required) - Collins Aerospace (RTX) | collins aerospace (rtx) | United States | 2026-12-12 07:37 UTC | visa | [Apply](https://jaabz.com/jobs/325725-systems-engineer-ii-onsite) |
-| Embedded Automotive Platforms Software Engineer | wayve | United States | 2026-12-12 07:27 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325724-senior-software-engineer-embedded-automotive-platforms) |
-| EPR Product Manager (Electronic Patient Record) | university hospitals of leicester nhs trust | UNITED KINGDOM | 2026-12-12 07:12 UTC | visa | [Apply](https://jaabz.com/jobs/325707-epr-product-manager) |
-| Senior Full Stack Engineer (TypeScript, NestJS, React) – Enterprise B2B SaaS | pending (visasponsor.jobs) | SINGAPORE | 2026-12-12 06:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325701-full-stack-engineer-tsnodejsreact) |
-| Senior Credit Analyst (Lending & Credit Strategy) - Data Team | monzo | UNITED KINGDOM | 2026-12-12 06:33 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325698-senior-credit-analyst-flex) |
-| Founding Full-Stack Engineer | dex | United States | 2026-12-12 06:14 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/257203-founding-full-stack-engineer-up-to-220k) |
-| CTO-Level Full-Stack Engineer (TypeScript/Node.js) – Fintech Automation Platform | dex | UNITED KINGDOM | 2026-12-12 06:07 UTC | visa | [Apply](https://jaabz.com/jobs/325692-senior-product-engineer-up-to-aps130k) |
-| AIT Thermal/ECLSS Team Leader (Spacecraft Integration & Testing) | The Exploration Company | GERMANY | 2026-12-12 05:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325679-ait-thermaleclss-team-leader) |
-| Avionics Systems Engineer (Flight Computer System) | The Exploration Company | GERMANY | 2026-12-12 05:38 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325675-avionics-system-engineer-flight-computer-system) |
-| AIT Mechanical Engineer (Lander Team) | The Exploration Company | FRANCE | 2026-12-12 05:36 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325674-ait-mechanical-engineer-lunar-lander) |
-| International Policy Lead, Technical Government Partnerships (AI Safety & Policy) | anthropic | UNITED KINGDOM | 2026-12-12 04:40 UTC | visa | [Apply](https://jaabz.com/jobs/325651-international-policy-lead-technical-government-partnerships) |
-| Senior Robotics Software Engineer (Perception & Localization) | hfbac - hiring for and building awesome companies | United States | 2026-12-12 04:21 UTC | visa | [Apply](https://jaabz.com/jobs/325647-senior-robotics-software-engineer) |
-| Senior Research Engineer, Foundation Models (AI/ML) | Merck | United States | 2026-12-12 04:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325646-sr-ml-research-engineer-foundation-models) |
-| Embedded Automotive Platforms Software Engineer | wayve | — | 2026-12-12 03:19 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325629-senior-software-engineer-embedded-automotive-platforms) |
-| Mixed-Signal Physical Design Engineer (ASIC) - Cork, Ireland | qualcomm technologies ireland limited | IRELAND | 2026-12-12 02:34 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/325609-mixed-signal-physical-design-engineer-cork-ireland) |
 
 ## About this file
 
