@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-18 13:42** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-19 12:59** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| HPC Processing Software Engineer (Radio Astronomy) | SKA Observatory | UNITED KINGDOM | 2026-12-18 13:42 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330160-hpc-data-processing-software-engineer-uk-based) |
-| Backend Engineer - Distributed Systems & Data Infrastructure (AI Scale-up) | surge group | United States | 2026-12-18 13:34 UTC | visa | [Apply](https://jaabz.com/jobs/330163-back-end-developer) |
-| Java Full Stack Developer | BeaconFire Inc. | United States | 2026-12-18 13:24 UTC | visa | [Apply](https://jaabz.com/jobs/190127-back-end-developer) |
-| Azure Data Architect (Contract, Brussels, Belgium) | a2g technologies | BELGIUM | 2026-12-18 13:09 UTC | visa | [Apply](https://jaabz.com/jobs/330145-azure-data-architect) |
-| Machine Learning Infrastructure Engineer - Safeguards | anthropic | United States | 2026-12-18 13:01 UTC | visa | [Apply](https://jaabz.com/jobs/252716-machine-learning-infrastructure-engineer-safeguards-research) |
-| Product Marketing Manager – Cardiovascular & Metabolic Diseases (Japan) | Merck | JAPAN | 2026-12-18 13:00 UTC | visa | [Apply](https://jaabz.com/jobs/330133-cardiovascular-i-metabolic-diseases-marketing-group-product-manager) |
-| Technical Product Owner for Digital Applications (Shop-Floor Systems) | GE Aerospace | UNITED KINGDOM | 2026-12-18 12:53 UTC | visa | [Apply](https://jaabz.com/jobs/330130-staff-technical-product-manager) |
-| Senior Product Manager, Workplace Platform (B2B Enterprise SaaS) | envoy | SAN FRANCISCO BAY AREA | 2026-12-18 12:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/291911-product-lead-spaces) |
-| Product Designer (UI/UX) - Dubai (Onsite, Relocation Required) | agapi | UNITED ARAB EMIRATES | 2026-12-18 12:50 UTC | visa | [Apply](https://jaabz.com/jobs/330117-product-designer-vietnamese-work-in-dubai) |
-| HPC Engineer (High-Performance Computing Optimization) | lace lithography | NORWAY | 2026-12-18 12:48 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330127-senior-hpcgpu-performance-engineer) |
-| Founding Engineer - Multiphysics Solver (Computational Physics) | simfinity labs | UNITED KINGDOM | 2026-12-18 12:47 UTC | visa | [Apply](https://jaabz.com/jobs/330128-founding-engineer-computational-physics) |
-| Entry-Level Java Full Stack Developer with AI Integration | BeaconFire Inc. | United States | 2026-12-18 12:45 UTC | visa | [Apply](https://jaabz.com/jobs/275226-ai-engineer) |
-| Technical Program Manager (AI/ML Platform & EU AI Gigafactory) | Multiverse Computing | SPAIN | 2026-12-18 12:30 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330107-technical-program-manager) |
-| Model-Based Systems Engineer (MBSE) - Spacecraft Development | The Exploration Company | GERMANY | 2026-12-18 12:26 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330104-systems-engineer-mbse) |
-| Staff Software Engineer, Environments Infrastructure | anthropic | United States | 2026-12-18 12:20 UTC | visa | [Apply](https://jaabz.com/jobs/271133-staff-software-engineer-environments-infrastructure) |
+| Senior/Staff/Principal Physical IC Design Engineer | CyberCoders | United States | 2026-12-19 12:59 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/331069-physical-design-engineer-senior-staff-or-principal-up-to-580k) |
+| Senior Machine Learning Engineer (Clinical AI) – UK Hybrid | referment | UNITED KINGDOM | 2026-12-19 12:57 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/331060-senior-aiml-engineer-9b87c15) |
+| Research Engineer - Reinforcement Learning | anthropic | United States | 2026-12-19 12:38 UTC | remote, visa, relocation | [Apply](https://jaabz.com/jobs/148326-research-engineer-machine-learning-reinforcement-learning) |
+| Senior FPGA Design Engineers (Quantum Computing Hardware) – Delft, Netherlands | connect-ai | NETHERLANDS | 2026-12-19 11:14 UTC | visa | [Apply](https://jaabz.com/jobs/331007-senior-fpga-design-engineer) |
+| IT Engineer (First Hire) | halluminate | United States | 2026-12-19 09:53 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330987-member-of-technical-staff-it-engineer) |
+| Demand Generation Marketer (Paid Acquisition) | petra | United States | 2026-12-19 09:29 UTC | visa | [Apply](https://jaabz.com/jobs/330982-demand-generation-marketer) |
+| Graduate Software Development Program (Entry Level) | flowtraders | — | 2026-12-19 08:38 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330952-engineering-manager-otc-trading) |
+| Senior Data Engineer (Azure and Microsoft Fabric) | ingrity | AUSTRALIA | 2026-12-19 08:06 UTC | visa | [Apply](https://jaabz.com/jobs/330947-senior-data-engineer-azure-and-microsoft-fabric) |
+| Engineer #1 | practical | United States | 2026-12-19 07:59 UTC | visa | [Apply](https://jaabz.com/jobs/330942-founding-engineer) |
+| Senior/Staff Backend Engineer - Payments Infrastructure | fuku | United States | 2026-12-19 07:39 UTC | visa | [Apply](https://jaabz.com/jobs/330934-seniorstaff-engineer) |
+| Manager, Cloud Network Security & Firewall Engineering (AWS/GCP) | Deloitte | United States | 2026-12-19 07:29 UTC | visa | [Apply](https://jaabz.com/jobs/330927-cyber-network-cloud-security-engineering-manager-cloud-network-security-cloud-firewall) |
+| Senior MAIT Electrical and Test Engineer (Spacecraft Verification) | the-exploration-company | GERMANY | 2026-12-19 06:47 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330901-senior-mait-electrical-and-test-engineer) |
+| MAIT Electrical and Test Engineer (Spacecraft Development) | the-exploration-company | GERMANY | 2026-12-19 06:46 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330902-mait-electrical-and-test-engineer) |
+| PhD-Level Computational Biologist (Integrative Bioinformatics & Machine Learning) – INTeRCePT3.0 Project | EMBL | GERMANY | 2026-12-19 05:55 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/330896-postdoc-integrative-multi-omics-in-precision-immuno-oncology) |
+| Search Platform Engineer (Distributed Systems) | anthropic | United States | 2026-12-19 05:10 UTC | visa | [Apply](https://jaabz.com/jobs/330876-senior-software-engineer-search) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
