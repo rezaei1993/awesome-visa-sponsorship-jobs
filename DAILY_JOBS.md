@@ -1,6 +1,6 @@
 # Daily Visa Sponsorship Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-20 13:06**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2026-12-21 16:43**_
 
 Browse more: [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)
 
