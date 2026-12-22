@@ -41,11 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-21 16:43** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-22 14:51** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
+| Digital Laboratory Transformation Lead (Sr. Lab Automation & Digital Laboratory Business Analyst / SME) - Dublin, Ireland | catalyx | IRELAND | 2026-12-22 14:41 UTC | visa | [Apply](https://jaabz.com/jobs/333170-digital-laboratory-transformation-lead) |
+| Senior Dynamics 365 Customer Engagement Developer (Hybrid, Nijmegen) | international it solution provider (client of nigel frank international) | NETHERLANDS | 2026-12-22 14:41 UTC | visa | [Apply](https://jaabz.com/jobs/333169-senior-d365-customer-engagement-ce-developer) |
+| Senior Scientific Software Engineer - HPC | Viridien | United States | 2026-12-22 14:40 UTC | visa | [Apply](https://jaabz.com/jobs/333168-scientific-software-developer) |
+| Junior Data Analyst (Remote) – Client Placement with Upskilling Opportunities | SynergisticIT | United States | 2026-12-22 14:35 UTC | visa | [Apply](https://jaabz.com/jobs/333161-jr-data-analyst-remote) |
+| Entry-Level Business Analyst – Technology Consulting (Master's Degree Required) | perfict global | United States | 2026-12-22 14:34 UTC | visa | [Apply](https://jaabz.com/jobs/333159-business-analyst) |
+| Data Analyst – Business Intelligence | Perfict | United States | 2026-12-22 14:34 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/333157-data-analytics-business-intelligence) |
+| Lab IT Technical Support Engineer (Windows 11 Upgrades & Regulated Environments) | catalyx | BELGIUM | 2026-12-22 14:21 UTC | visa | [Apply](https://jaabz.com/jobs/333150-lab-it-technical-support-engineer) |
+| Infrastructure Engineer – Distributed Compute (Hedge Fund) | world leading hedge fund | United States | 2026-12-22 14:18 UTC | visa | [Apply](https://jaabz.com/jobs/333143-software-engineer) |
+| Senior Data Scientist/Biostatistician (Hepatitis B Elimination Lab) – Contract (5 Years) | the francis crick institute | UNITED KINGDOM | 2026-12-22 14:18 UTC | visa | [Apply](https://jaabz.com/jobs/333142-senior-data-scientistbiostatistician-matthews-lab) |
+| Automation/SDET Lead (Playwright, CI/CD, AI Testing) – Hybrid (Dallas, Tampa, Nashville) | Bright Vision Technologies | United States | 2026-12-22 14:18 UTC | visa | [Apply](https://jaabz.com/jobs/333140-14-year-automationsdet-lead-dallas-or-nashville-or-tampa-only-tn-or-usc-or-gc) |
+| Junior Generative AI Engineer (Remote) | BeaconFire Inc. | United States | 2026-12-22 14:17 UTC | visa | [Apply](https://jaabz.com/jobs/333137-generative-ai-engineer) |
+| AI Engineer (Python, Machine Learning & Generative AI) – Full-Time, Onsite, Multiple U.S. Locations | perfict global | United States | 2026-12-22 14:16 UTC | visa | [Apply](https://jaabz.com/jobs/333136-ai-engineer-a-python-machine-learning-generative-ai) |
+| Full-Time Remote Software Developer (Java, Python, Data Science, or Machine Learning) – Entry-Level Opportunities | SynergisticIT | United States | 2026-12-22 14:14 UTC | visa | [Apply](https://jaabz.com/jobs/333132-software-developer-javascript-c-remote-opportunity) |
+| Senior Full-Stack Engineer (San Francisco or Seattle) | Jack | United States | 2026-12-22 14:14 UTC | visa | [Apply](https://jaabz.com/jobs/333129-software-engineer) |
+| Data Engineer – Enterprise Data Platform Implementation (Riyadh, Saudi Arabia) | Recruitable | SAUDI ARABIA | 2026-12-22 14:13 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/333128-senior-data-engineer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
