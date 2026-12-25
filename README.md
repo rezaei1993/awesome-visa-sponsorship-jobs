@@ -41,25 +41,11 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-24 14:42** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-25 14:35** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Talent Acquisition Lead – Robotics & AI Engineering (UAE) | ventureone (robotics-focused venture) | UNITED ARAB EMIRATES | 2026-12-24 14:02 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/335039-ta-lead) |
-| Recruiting Coordinator at David AI | david ai | United States | 2026-12-24 14:02 UTC | visa | [Apply](https://jaabz.com/jobs/335038-recruiting-coordinator) |
-| Senior SAP S/4HANA Reporting & Analytics Analyst (Onsite, PA) | Tachyon Technologies | United States | 2026-12-24 13:53 UTC | visa | [Apply](https://jaabz.com/jobs/335023-sap-sac-consultant-local-to-pa12-years) |
-| Forward Deployed Engineer (Applied AI) – Amsterdam (Hybrid) | riverflex | NETHERLANDS | 2026-12-24 13:30 UTC | visa | [Apply](https://jaabz.com/jobs/335012-forward-deployed-engineer) |
-| Senior Data Scientist (Farmington Hills, Michigan) | ecera system | United States | 2026-12-24 13:27 UTC | visa | [Apply](https://jaabz.com/jobs/335004-senior-data-specialist) |
-| Senior Embedded Software Engineer | ecera system | United States | 2026-12-24 13:18 UTC | visa | [Apply](https://jaabz.com/jobs/334998-senior-embedded-software-engineer) |
-| Research Scientist – Computational Chemistry & Machine Learning (Life Sciences) | anthropic | United States | 2026-12-24 11:59 UTC | visa | [Apply](https://jaabz.com/jobs/334960-research-scientist-life-sciences-computational-chemistry) |
-| Senior Global AI-Driven Marketing Communications Manager (Contract, Eindhoven, Netherlands) | philips (client of a2g consulting bv) | NETHERLANDS | 2026-12-24 11:45 UTC | visa | [Apply](https://jaabz.com/jobs/334941-senior-global-ai-driven-marketing-communications-manager) |
-| Integration Engineer (Go To Market Systems) - AI-Powered Platforms | anthropic | United States | 2026-12-24 11:36 UTC | visa | [Apply](https://jaabz.com/jobs/334925-integrations-engineer-gtm-systems) |
-| Staff Software Engineer, Connector Activation & Ecosystem Growth | anthropic | United States | 2026-12-24 11:36 UTC | visa | [Apply](https://jaabz.com/jobs/334924-staff-software-engineer-enterprise-connectivity) |
-| Data Engineer, GTM Systems Data Foundations (Anthropic) | anthropic | United States | 2026-12-24 11:24 UTC | visa | [Apply](https://jaabz.com/jobs/334895-data-foundations-gtm-systems) |
-| HR Manager | upgate | CYPRUS | 2026-12-24 10:30 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334883-hr-manager) |
-| Site Activation Lead | Leidos | KAZAKHSTAN | 2026-12-24 10:30 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334882-site-lead-commercial-international-projects) |
-| Project Manager for Software | qualinx b.v. | NETHERLANDS | 2026-12-24 09:56 UTC | visa | [Apply](https://jaabz.com/jobs/334859-software-project-manager-lead) |
-| Lead Data Scientist | monzo | UNITED KINGDOM | 2026-12-24 09:49 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/334857-lead-data-scientist) |
+| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
