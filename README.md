@@ -41,11 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-25 14:35** · showing **0** of 0 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-26 13:59** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| _No matching jobs in today's digest_ | — | — | — | — | [Jaabz](https://jaabz.com) |
+| Full Stack .NET Developer (Pension Administration Systems) – Remote (U.S.) | bitsoft international, inc. | United States | 2026-12-26 13:54 UTC | visa | [Apply](https://jaabz.com/jobs/336117-net-developer) |
+| HR Manager (People Partner) – UK Operations | Via | UNITED KINGDOM | 2026-12-26 12:33 UTC | visa | [Apply](https://jaabz.com/jobs/336096-hr-manager) |
+| Forward Deployed Engineer – AI-Driven Enterprise Workflow Optimization (San Francisco Bay Area) | flowgen labs | United States | 2026-12-26 12:21 UTC | visa | [Apply](https://jaabz.com/jobs/336089-ai-strategist) |
+| Senior/Staff Product Engineer (Tech Agnostic) – Production Agentic AI – Relocation to London | Owen Thomas | UNITED KINGDOM | 2026-12-26 12:07 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/336077-senior-staff-product-engineers-tech-agnostic-production-agentic-ai-european-relocation-to-london-aps100k-aps200k-equity-aps15k-relocation-package-family-visa-sponsorship) |
+| AI Agent Engineer (SAP & Enterprise Automation) | flowgen labs | United States | 2026-12-26 12:07 UTC | visa | [Apply](https://jaabz.com/jobs/336075-forward-deployed-engineer) |
+| Research Scientist / Engineer - AI Agentic Systems (San Francisco Bay Area) | flowgen labs | United States | 2026-12-26 11:55 UTC | visa | [Apply](https://jaabz.com/jobs/336056-founding-research-engineer) |
+| Senior Full-Stack Engineer (AI Data Collection Systems) – London, UK | scope | UNITED KINGDOM | 2026-12-26 11:55 UTC | visa | [Apply](https://jaabz.com/jobs/336057-senior-software-engineer) |
+| Senior Backend Architect / AI Systems Engineer (San Francisco Bay Area) | flowgen labs | United States | 2026-12-26 11:49 UTC | visa | [Apply](https://jaabz.com/jobs/336045-staff-software-engineer) |
+| Integrations Engineer (First Hire) – AI Data Collection Platform | scope | UNITED KINGDOM | 2026-12-26 11:48 UTC | visa | [Apply](https://jaabz.com/jobs/336044-integrations-engineer) |
+| Staff Software Engineer (Distributed Systems & AI Integration) | flowgen labs | United States | 2026-12-26 11:45 UTC | visa | [Apply](https://jaabz.com/jobs/336042-staff-software-engineer) |
+| Forward Deployed Engineer (FDE) – AI-Powered Enterprise Solutions | rox | United States | 2026-12-26 09:48 UTC | visa | [Apply](https://jaabz.com/jobs/336002-forward-deployed-engineer-fde) |
+| Avionics System Test and Certification Lead | archer | United States | 2026-12-26 08:10 UTC | visa | [Apply](https://jaabz.com/jobs/335985-senior-principal-systems-engineer-a-certification-lead-avionics-computing-products-onsite) |
+| System Engineer - Comm/Satcom | collins aerospace | United States | 2026-12-26 08:10 UTC | visa | [Apply](https://jaabz.com/jobs/335984-senior-avionics-systems-engineer-onsite) |
+| CFD Solver Engineer | universalagi | United States | 2026-12-26 08:10 UTC | visa | [Apply](https://jaabz.com/jobs/335982-gpu-cfd-solver-developer) |
+| ICT Support Specialist | glassdoor | AUSTRALIA | 2026-12-26 07:08 UTC | visa | [Apply](https://jaabz.com/jobs/335981-ict-customer-support-officer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
