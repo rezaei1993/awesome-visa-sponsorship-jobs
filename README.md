@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-26 13:59** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-27 14:17** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Full Stack .NET Developer (Pension Administration Systems) – Remote (U.S.) | bitsoft international, inc. | United States | 2026-12-26 13:54 UTC | visa | [Apply](https://jaabz.com/jobs/336117-net-developer) |
-| HR Manager (People Partner) – UK Operations | Via | UNITED KINGDOM | 2026-12-26 12:33 UTC | visa | [Apply](https://jaabz.com/jobs/336096-hr-manager) |
-| Forward Deployed Engineer – AI-Driven Enterprise Workflow Optimization (San Francisco Bay Area) | flowgen labs | United States | 2026-12-26 12:21 UTC | visa | [Apply](https://jaabz.com/jobs/336089-ai-strategist) |
-| Senior/Staff Product Engineer (Tech Agnostic) – Production Agentic AI – Relocation to London | Owen Thomas | UNITED KINGDOM | 2026-12-26 12:07 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/336077-senior-staff-product-engineers-tech-agnostic-production-agentic-ai-european-relocation-to-london-aps100k-aps200k-equity-aps15k-relocation-package-family-visa-sponsorship) |
-| AI Agent Engineer (SAP & Enterprise Automation) | flowgen labs | United States | 2026-12-26 12:07 UTC | visa | [Apply](https://jaabz.com/jobs/336075-forward-deployed-engineer) |
-| Research Scientist / Engineer - AI Agentic Systems (San Francisco Bay Area) | flowgen labs | United States | 2026-12-26 11:55 UTC | visa | [Apply](https://jaabz.com/jobs/336056-founding-research-engineer) |
-| Senior Full-Stack Engineer (AI Data Collection Systems) – London, UK | scope | UNITED KINGDOM | 2026-12-26 11:55 UTC | visa | [Apply](https://jaabz.com/jobs/336057-senior-software-engineer) |
-| Senior Backend Architect / AI Systems Engineer (San Francisco Bay Area) | flowgen labs | United States | 2026-12-26 11:49 UTC | visa | [Apply](https://jaabz.com/jobs/336045-staff-software-engineer) |
-| Integrations Engineer (First Hire) – AI Data Collection Platform | scope | UNITED KINGDOM | 2026-12-26 11:48 UTC | visa | [Apply](https://jaabz.com/jobs/336044-integrations-engineer) |
-| Staff Software Engineer (Distributed Systems & AI Integration) | flowgen labs | United States | 2026-12-26 11:45 UTC | visa | [Apply](https://jaabz.com/jobs/336042-staff-software-engineer) |
-| Forward Deployed Engineer (FDE) – AI-Powered Enterprise Solutions | rox | United States | 2026-12-26 09:48 UTC | visa | [Apply](https://jaabz.com/jobs/336002-forward-deployed-engineer-fde) |
-| Avionics System Test and Certification Lead | archer | United States | 2026-12-26 08:10 UTC | visa | [Apply](https://jaabz.com/jobs/335985-senior-principal-systems-engineer-a-certification-lead-avionics-computing-products-onsite) |
-| System Engineer - Comm/Satcom | collins aerospace | United States | 2026-12-26 08:10 UTC | visa | [Apply](https://jaabz.com/jobs/335984-senior-avionics-systems-engineer-onsite) |
-| CFD Solver Engineer | universalagi | United States | 2026-12-26 08:10 UTC | visa | [Apply](https://jaabz.com/jobs/335982-gpu-cfd-solver-developer) |
-| ICT Support Specialist | glassdoor | AUSTRALIA | 2026-12-26 07:08 UTC | visa | [Apply](https://jaabz.com/jobs/335981-ict-customer-support-officer) |
+| AI Engineer 5 – Gen AI Platform Services: Agentic Systems (Full-Time, Mid-Senior Level) | Capital One | United States | 2026-12-27 13:07 UTC | visa | [Apply](https://jaabz.com/jobs/336494-ai-engineer) |
+| Senior Staff Machine Learning Engineer (AI Transformation & Production Scaling) | Capital One | United States | 2026-12-27 13:06 UTC | visa | [Apply](https://jaabz.com/jobs/336493-machine-learning-engineer) |
+| Staff Platform Engineer (Hybrid) – Netherlands | european e-commerce logistics scale-up (unnamed in jd) | NETHERLANDS | 2026-12-27 12:46 UTC | visa | [Apply](https://jaabz.com/jobs/336485-staff-platform-engineer) |
+| Azure/Databricks Infrastructure Engineer III – AI & Engineering Practice | Deloitte | United States | 2026-12-27 09:21 UTC | visa | [Apply](https://jaabz.com/jobs/336419-azuredatabricks-infrastructure-engineer) |
+| Engineering Manager, Release Engineering (Developer Experience) – Berlin | Superhuman | GERMANY | 2026-12-27 08:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/336399-engineering-manager-release-engineering) |
+| Technical Support Engineer (Remote, AI-Focused) | Wispr Flow | United States | 2026-12-27 07:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/336393-technical-support-engineer-100-remote) |
+| Water Infrastructure Practice Leader (Civil Engineering) | civil science | United States | 2026-12-27 07:36 UTC | visa | [Apply](https://jaabz.com/jobs/336385-practice-leader-water-infrastructure-las-vegas) |
+| Water Infrastructure Practice Leader (Civil Engineering) | civil science | United States | 2026-12-27 07:36 UTC | visa | [Apply](https://jaabz.com/jobs/336386-practice-leader-water-infrastructure-122026) |
+| Security Systems Tester (Software Testing Specialist) | glassdoor | UNITED KINGDOM | 2026-12-27 06:39 UTC | visa | [Apply](https://jaabz.com/jobs/336382-it-quality-and-testing-analyst-security-systems) |
+| Research Engineer, Alignment Science (London) | anthropic | UNITED KINGDOM | 2026-12-27 06:22 UTC | visa | [Apply](https://jaabz.com/jobs/336376-expression-of-interest-research-engineer-scientist-alignment-london) |
+| Research Scientist – Multi-Agent Systems and Reinforcement Learning | anthropic | United States | 2026-12-27 06:22 UTC | visa | [Apply](https://jaabz.com/jobs/336375-staff-research-scientist-multi-agent) |
+| Entry-Level Cyber Security Professional (Manchester, UK) | athelstanone pty ltd | UNITED KINGDOM | 2026-12-27 06:02 UTC | visa | [Apply](https://jaabz.com/jobs/336367-cyber-security-professional-entry-position) |
+| Research Scientist – Computational Chemistry & Machine Learning (Life Sciences) | anthropic | United States | 2026-12-27 04:44 UTC | visa | [Apply](https://jaabz.com/jobs/336353-research-scientist-life-sciences-computational-chemistry) |
+| AIT Thermal/ECLSS Team Leader (Aerospace Integration & Testing) | The Exploration Company | GERMANY | 2026-12-27 04:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/336350-ait-thermaleclss-team-leader) |
+| Senior AI/ML Software Engineer – Data & Marketing Workflows (Fully Remote) | true-talent-solutions-partners | United States | 2026-12-27 02:42 UTC | visa | [Apply](https://jaabz.com/jobs/336336-software-engineer-ai-agents) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
