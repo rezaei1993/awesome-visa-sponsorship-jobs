@@ -41,25 +41,25 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2026-12-30 14:56** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2026-12-31 15:08** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
-| Staff Software Engineer, Infrastructure (GCP/Kubernetes/PostgreSQL Migration) | Stream | NETHERLANDS | 2026-12-30 14:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338383-staff-software-engineer-infrastructure) |
-| Forward Deployed Engineer (FDE) – AI-Native Workflows | rox | United States | 2026-12-30 14:32 UTC | visa | [Apply](https://jaabz.com/jobs/338382-forward-deployed-engineer-fde) |
-| Research Scientist – Computational Chemistry & Machine Learning (Life Sciences) | anthropic | United States | 2026-12-30 13:34 UTC | visa | [Apply](https://jaabz.com/jobs/338371-research-scientist-life-sciences-computational-chemistry) |
-| Research Engineer – Agent Team Scaling (Research & Engineering Hybrid) | anthropic | United States | 2026-12-30 13:01 UTC | visa | [Apply](https://jaabz.com/jobs/338358-staff-research-engineer-multi-agent-scaling) |
-| PPC Specialist (Google Ads & Meta) – AI-Driven Campaign Optimization | Puffy | INDIA | 2026-12-30 12:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338350-ppc-specialist-remote) |
-| Control System Engineer (Hardware/Software) – Rail Automation | laser precision solutions (lps) | NETHERLANDS | 2026-12-30 12:02 UTC | visa | [Apply](https://jaabz.com/jobs/338336-control-system-engineer) |
-| Solar Reliability Engineer (Utility-Scale Solar Fleet Optimization) | engie north america inc. | United States | 2026-12-30 11:52 UTC | visa | [Apply](https://jaabz.com/jobs/338332-solar-reliability-engineer) |
-| Head of Brand Activation (Marketing) | superpower | United States | 2026-12-30 11:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338329-brand-director) |
-| Staff Infrastructure Engineer (AI & Cloud Infrastructure) – San Francisco, CA | digivance solutions | United States | 2026-12-30 11:05 UTC | visa | [Apply](https://jaabz.com/jobs/338322-staff-infrastructure-engineer) |
-| IT Infrastructure & Full-Stack Developer Roles in Laos – Digital Transformation & Fintech | navigos search (partnering with a leading financial services company in laos) | LAOS | 2026-12-30 10:55 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338318-working-in-laos-it-career-opportunities-at-a-leading-financial-services-company) |
-| Senior C++ Quantitative Library Architect (Macro Trading) | multi-strat hedge fund (unnamed) | United States | 2026-12-30 10:49 UTC | visa | [Apply](https://jaabz.com/jobs/338312-senior-c-quant-developer-macro) |
-| Product Security Engineer (Cloud, Robotics, and IoT Security) | rapyuta robotics | JAPAN | 2026-12-30 10:40 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338307-product-security-engineer) |
-| Game Technical Artist (Unity/2D Pipelines) – Remote (Spain Timezone) | lingokids | SPAIN | 2026-12-30 09:11 UTC | visa | [Apply](https://jaabz.com/jobs/338269-senior-technical-artist-full-remote) |
-| Senior Product Engineer – Autonomous AI Negotiation Agent (London, UK) | dex’s trusted partner company (autonomous ai negotiation agent startup) | UNITED KINGDOM | 2026-12-30 09:11 UTC | visa | [Apply](https://jaabz.com/jobs/338268-product-engineer-up-to-aps150k) |
-| Early Product Engineer – Safety-Critical Workflow Automation (Full-Stack, TypeScript) | dex’s trusted partner company (safety-critical workflow automation platform) | UNITED KINGDOM | 2026-12-30 08:53 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338258-product-engineer) |
+| Site Reliability Engineer (Mid-Level/Senior) – Remote (US-Based) | twelve | United States | 2026-12-31 14:06 UTC | visa | [Apply](https://jaabz.com/jobs/338778-site-reliability-engineer) |
+| Lifecycle Marketing Lead (Email & SMS Campaigns) – Klaviyo & Knock Specialist | superpower | United States | 2026-12-31 10:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338755-lifecycle-lead) |
+| Production DevOps Engineer (High-Frequency Trading) – London | alfa ai | UNITED KINGDOM | 2026-12-31 08:33 UTC | visa | [Apply](https://jaabz.com/jobs/338736-production-devops-engineer) |
+| New Grad Program – AI Engineer (Full-Time, Onsite in San Francisco) | Loop | United States | 2026-12-31 06:00 UTC | visa | [Apply](https://jaabz.com/jobs/338719-2027-new-grad-ai-software-engineer-sf) |
+| Infrastructure Engineer – Core Banking (Visa Sponsorship Available) | fr consultancy | UNITED ARAB EMIRATES | 2026-12-31 05:42 UTC | visa | [Apply](https://jaabz.com/jobs/338716-infrastructure-engineer) |
+| Senior Java Developer (VP Level) – Hybrid Role in Boston, MA | wissen technology | United States | 2026-12-31 05:27 UTC | visa | [Apply](https://jaabz.com/jobs/338709-senior-java-developer) |
+| Java Engineer with Strong Database Experience (Associate/AVP) – Hybrid Role in Montreal | wissen technology | CANADA | 2026-12-31 04:54 UTC | visa | [Apply](https://jaabz.com/jobs/338693-java-engineer) |
+| Java Software Engineer (Full-Time, Remote to Start) | BeaconFire Inc. | United States | 2026-12-31 04:50 UTC | visa | [Apply](https://jaabz.com/jobs/338688-java-software-engineer) |
+| Platform Quality Engineer | justplay-gmbh | GERMANY | 2026-12-31 03:35 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338629-platform-quality-engineer-all-genders) |
+| Backend Engineer - Agent Evaluation Platform | true-talent-solutions-partners | United States | 2026-12-31 03:15 UTC | visa | [Apply](https://jaabz.com/jobs/338616-full-stack-engineer-agent-evaluation-reliability) |
+| Staff Software Engineer - Healthtech Billing Platform | true-talent-solutions-partners | United States | 2026-12-31 03:15 UTC | visa | [Apply](https://jaabz.com/jobs/338615-staff-software-engineer-biller-workflows) |
+| Senior Target Digital Network Analyst | Booz Allen Hamilton | — | 2026-12-31 02:57 UTC | visa | [Apply](https://jaabz.com/jobs/338601-target-digital-network-analyst-senior) |
+| HR Manager, North America | japanese manufacturing saas company | United States | 2026-12-31 02:17 UTC | visa | [Apply](https://jaabz.com/jobs/338596-hr-manager-north-america) |
+| Senior Technical Talent Acquisition Partner | applike group | GERMANY | 2026-12-31 01:51 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338589-senior-talent-partner-tech-product-fmd) |
+| Android Engineer | fuku | United States | 2026-12-31 01:33 UTC | visa | [Apply](https://jaabz.com/jobs/338588-android-engineer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 
