@@ -41,10 +41,17 @@ Fresh **Visa sponsorship** roles are updated automatically every day:
 <!-- JAABZ-DAILY-JOBS:START -->
 ## Today's Visa sponsorship jobs from Jaabz
 
-_Auto-updated · UTC **2027-01-01 15:39** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
+_Auto-updated · UTC **2027-01-02 14:18** · showing **15** of 75 · [full digest](DAILY_JOBS.md) · [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)_
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Mobile Software Engineering Intern (iOS/Android) at Verkada | Verkada | United States | 2027-01-02 10:06 UTC | visa | [Apply](https://jaabz.com/jobs/339529-mobile-software-engineering-intern-2027) |
+| Java / MERN Stack Software Engineer (Remote to Start) | BeaconFire Inc. | United States | 2027-01-02 07:05 UTC | visa | [Apply](https://jaabz.com/jobs/339494-java-software-engineer) |
+| ML Infrastructure Engineer | ai talent hope | United States | 2027-01-02 03:16 UTC | visa | [Apply](https://jaabz.com/jobs/339447-ml-infrastructure-engineer) |
+| Senior Full Stack Engineer (AI Fraud Detection) – London | ai software company (employer name not explicitly stated) | UNITED KINGDOM | 2027-01-01 19:04 UTC | visa | [Apply](https://jaabz.com/jobs/339342-full-stack-engineer) |
+| Junior Generative AI Engineer (Remote to Start) | BeaconFire Inc. | United States | 2027-01-01 18:42 UTC | visa | [Apply](https://jaabz.com/jobs/339338-generative-ai-engineer) |
+| Junior Data Engineer (ETL/ELT, Python, SQL) | BeaconFire Inc. | United States | 2027-01-01 18:00 UTC | visa | [Apply](https://jaabz.com/jobs/339322-data-engineer) |
+| Lead Data Scientist | homerton healthcare nhs foundation trust | UNITED KINGDOM | 2027-01-01 15:53 UTC | visa | [Apply](https://jaabz.com/jobs/339274-lead-data-scientist) |
 | Data Science - Customer and Digital Graduate Programme (2027) at Barclays | barclays | UNITED KINGDOM | 2027-01-01 07:15 UTC | visa | [Apply](https://jaabz.com/jobs/339129-2027-customer-and-digital-data-science-graduate-programme-glasgow) |
 | IT Network Specialist (Network Infrastructure Support) | asico real estate | UNITED ARAB EMIRATES | 2027-01-01 02:02 UTC | visa | [Apply](https://jaabz.com/jobs/339078-it-network-specialist) |
 | Java Software Engineer (Full-Time, Remote to Start) | BeaconFire Inc. | United States | 2026-12-31 23:25 UTC | visa | [Apply](https://jaabz.com/jobs/339045-java-software-engineer) |
@@ -53,13 +60,6 @@ _Auto-updated · UTC **2027-01-01 15:39** · showing **15** of 75 · [full diges
 | Senior Data Infrastructure Engineer | clera | United States | 2026-12-31 19:27 UTC | visa | [Apply](https://jaabz.com/jobs/338838-data-infrastructure-engineer-query-engine) |
 | Lead Product Marketing Manager, AI Infrastructure | clera | United States | 2026-12-31 19:27 UTC | visa | [Apply](https://jaabz.com/jobs/338837-senior-product-marketing-manager) |
 | Junior Generative AI Engineer (Remote to Start) | BeaconFire Inc. | United States | 2026-12-31 16:30 UTC | visa | [Apply](https://jaabz.com/jobs/338806-generative-ai-engineer) |
-| Full Stack Engineer (TypeScript) – AI Product Development | trg. | UNITED KINGDOM | 2026-12-31 15:29 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338794-product-engineer) |
-| Cyber Security Incident Response Analyst (Prague, Czech Republic) | merck & co., inc. (merck sharp & dohme llc) | CZECHIA | 2026-12-31 15:28 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338790-incident-response-analyst) |
-| Site Reliability Engineer (Mid-Level/Senior) – Remote (US-Based) | twelve | United States | 2026-12-31 14:06 UTC | visa | [Apply](https://jaabz.com/jobs/338778-site-reliability-engineer) |
-| Lifecycle Marketing Lead (Email & SMS Campaigns) – Klaviyo & Knock Specialist | superpower | United States | 2026-12-31 10:50 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338755-lifecycle-lead) |
-| Production DevOps Engineer (High-Frequency Trading) – London | alfa ai | UNITED KINGDOM | 2026-12-31 08:33 UTC | visa | [Apply](https://jaabz.com/jobs/338736-production-devops-engineer) |
-| New Grad Program – AI Engineer (Full-Time, Onsite in San Francisco) | Loop | United States | 2026-12-31 06:00 UTC | visa | [Apply](https://jaabz.com/jobs/338719-2027-new-grad-ai-software-engineer-sf) |
-| Infrastructure Engineer – Core Banking (Visa Sponsorship Available) | fr consultancy | UNITED ARAB EMIRATES | 2026-12-31 05:42 UTC | visa | [Apply](https://jaabz.com/jobs/338716-infrastructure-engineer) |
 
 <!-- JAABZ-DAILY-JOBS:END -->
 

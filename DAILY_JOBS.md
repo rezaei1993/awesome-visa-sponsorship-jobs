@@ -1,11 +1,18 @@
 # Daily Visa Sponsorship Tech Jobs from Jaabz
 
-_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2027-01-01 15:39**_
+_Auto-updated daily from [Jaabz](https://jaabz.com) · last refresh (UTC): **2027-01-02 14:18**_
 
 Browse more: [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)
 
 | Role | Company | Country | Posted (UTC) | Tags | Link |
 | --- | --- | --- | --- | --- | --- |
+| Mobile Software Engineering Intern (iOS/Android) at Verkada | Verkada | United States | 2027-01-02 10:06 UTC | visa | [Apply](https://jaabz.com/jobs/339529-mobile-software-engineering-intern-2027) |
+| Java / MERN Stack Software Engineer (Remote to Start) | BeaconFire Inc. | United States | 2027-01-02 07:05 UTC | visa | [Apply](https://jaabz.com/jobs/339494-java-software-engineer) |
+| ML Infrastructure Engineer | ai talent hope | United States | 2027-01-02 03:16 UTC | visa | [Apply](https://jaabz.com/jobs/339447-ml-infrastructure-engineer) |
+| Senior Full Stack Engineer (AI Fraud Detection) – London | ai software company (employer name not explicitly stated) | UNITED KINGDOM | 2027-01-01 19:04 UTC | visa | [Apply](https://jaabz.com/jobs/339342-full-stack-engineer) |
+| Junior Generative AI Engineer (Remote to Start) | BeaconFire Inc. | United States | 2027-01-01 18:42 UTC | visa | [Apply](https://jaabz.com/jobs/339338-generative-ai-engineer) |
+| Junior Data Engineer (ETL/ELT, Python, SQL) | BeaconFire Inc. | United States | 2027-01-01 18:00 UTC | visa | [Apply](https://jaabz.com/jobs/339322-data-engineer) |
+| Lead Data Scientist | homerton healthcare nhs foundation trust | UNITED KINGDOM | 2027-01-01 15:53 UTC | visa | [Apply](https://jaabz.com/jobs/339274-lead-data-scientist) |
 | Data Science - Customer and Digital Graduate Programme (2027) at Barclays | barclays | UNITED KINGDOM | 2027-01-01 07:15 UTC | visa | [Apply](https://jaabz.com/jobs/339129-2027-customer-and-digital-data-science-graduate-programme-glasgow) |
 | IT Network Specialist (Network Infrastructure Support) | asico real estate | UNITED ARAB EMIRATES | 2027-01-01 02:02 UTC | visa | [Apply](https://jaabz.com/jobs/339078-it-network-specialist) |
 | Java Software Engineer (Full-Time, Remote to Start) | BeaconFire Inc. | United States | 2026-12-31 23:25 UTC | visa | [Apply](https://jaabz.com/jobs/339045-java-software-engineer) |
@@ -74,13 +81,6 @@ Browse more: [Visa sponsorship hub](https://jaabz.com/jobs/visasponsorship)
 | PPC Specialist (Google Ads & Meta) – AI-Driven Campaign Optimization | Puffy | UNITED ARAB EMIRATES | 2026-12-30 08:39 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338248-ppc-specialist-remote) |
 | Database Platform Engineer (PostgreSQL, DynamoDB, AWS) – Hybrid Role in Japan | paypay | JAPAN | 2026-12-30 06:25 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338207-cloud-platform-engineer-db-specialist) |
 | Senior SET/QA Engineer (Leader Candidate) – Tokyo, Japan (Partial Remote, Visa Sponsorship Available) | meetsmore | JAPAN | 2026-12-30 06:23 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338202-setqa-engineer-seniorleader-candidate) |
-| Global Systems Reliability Engineer (AWS, Kubernetes, Go/Java) – Dublin, Ireland | Stripe | IRELAND | 2026-12-30 06:06 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338200-senior-systems-reliability-engineer) |
-| Product Manager – Operational Flows & Compliance (Fintech/KYC/Payouts) | Mayflower | CYPRUS | 2026-12-30 06:02 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338197-product-manager) |
-| Founding Senior Engineer – AI Work History Modeling (London) | dex’s trusted partner company (early-stage ai research team) | UNITED KINGDOM | 2026-12-30 05:45 UTC | visa | [Apply](https://jaabz.com/jobs/338188-founding-senior-engineer-up-to-aps140k) |
-| Test Systems Engineer (Automation & Instrumentation) | abundant health for humanity | United States | 2026-12-30 05:39 UTC | visa | [Apply](https://jaabz.com/jobs/338186-senior-automation-engineer-lab-biosensors) |
-| Reinforcement Learning Security Engineer (ML Systems & Security) | anthropic | United States | 2026-12-30 05:20 UTC | visa | [Apply](https://jaabz.com/jobs/338180-security-engineer-research-engineer-rl-security) |
-| Staff Engineer – Real-Time AI Voice & Compliance Systems (Fintech) | alfa ai | United States | 2026-12-30 03:37 UTC | visa, relocation | [Apply](https://jaabz.com/jobs/338157-staff-engineer) |
-| Senior Full-Stack Software Engineer (Founding Role) – Enterprise Agentic AI Platform | alfa ai | United States | 2026-12-30 02:38 UTC | visa | [Apply](https://jaabz.com/jobs/338147-senior-full-stack-software-engineer) |
 
 ## About this file
 
